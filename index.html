@@ -70,9 +70,16 @@
   --border:rgba(192,132,252,.24);
 }
 
-* { margin:0; padding:0; box-sizing:border-box; }
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
 
-html { scroll-behavior:smooth; overflow-x:clip; }
+html {
+  scroll-behavior:smooth;
+  overflow-x:clip;
+}
 
 body {
   width:100%;
@@ -95,11 +102,23 @@ body::before {
     radial-gradient(circle at 85% 75%,rgba(168,85,247,.12),transparent 35%);
 }
 
-a { color:inherit; text-decoration:none; }
+a {
+  color:inherit;
+  text-decoration:none;
+}
 
-.container { width:min(1120px,90%); margin:auto; }
+button {
+  font-family:inherit;
+}
 
-section { padding:80px 0; }
+.container {
+  width:min(1120px,90%);
+  margin:auto;
+}
+
+section {
+  padding:80px 0;
+}
 
 .gradient-text {
   background:linear-gradient(90deg,#c084fc,#f0abfc,#a855f7);
@@ -127,7 +146,7 @@ section { padding:80px 0; }
   border-radius:30px;
   color:white;
   background:rgba(168,85,247,.12);
-  transition:background .25s,box-shadow .25s;
+  transition:background .25s,box-shadow .25s,transform .25s;
   cursor:pointer;
   font-size:14px;
 }
@@ -174,7 +193,9 @@ header {
   transition:color .2s;
 }
 
-.nav-links a:hover { color:var(--violet); }
+.nav-links a:hover {
+  color:var(--violet);
+}
 
 .menu-btn {
   display:none;
@@ -183,6 +204,7 @@ header {
   border:1px solid var(--border);
   border-radius:8px;
   padding:8px 12px;
+  cursor:pointer;
 }
 
 /* HERO */
@@ -214,7 +236,10 @@ header {
   margin-bottom:12px;
 }
 
-.hero h2 { font-size:25px; margin-bottom:18px; }
+.hero h2 {
+  font-size:25px;
+  margin-bottom:18px;
+}
 
 .hero p {
   color:var(--muted);
@@ -222,16 +247,30 @@ header {
   margin-bottom:25px;
 }
 
-.hero-buttons { display:flex; flex-wrap:wrap; gap:12px; }
+.hero-buttons {
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+}
+
+/* PROFILE PHOTO */
 
 .profile-frame {
   width:min(300px,100%);
   aspect-ratio:1;
   margin:auto;
   padding:8px;
+  border:0;
   border-radius:50%;
   background:linear-gradient(135deg,#a855f7,#2e1065,#e879f9);
   box-shadow:0 0 35px rgba(168,85,247,.3);
+  cursor:zoom-in;
+  transition:box-shadow .3s,transform .3s;
+}
+
+.profile-frame:hover {
+  box-shadow:0 0 45px rgba(168,85,247,.65);
+  transform:scale(1.025);
 }
 
 .profile-photo {
@@ -255,6 +294,54 @@ header {
   font-weight:bold;
 }
 
+/* PHOTO ZOOM */
+
+.photo-modal {
+  display:none;
+  position:fixed;
+  inset:0;
+  z-index:2000;
+  align-items:center;
+  justify-content:center;
+  padding:20px;
+  background:rgba(0,0,0,.92);
+  backdrop-filter:blur(12px);
+}
+
+.photo-modal.show {
+  display:flex;
+}
+
+.photo-modal img {
+  display:block;
+  max-width:min(90vw,600px);
+  max-height:82vh;
+  object-fit:contain;
+  border-radius:18px;
+  border:2px solid rgba(192,132,252,.75);
+  box-shadow:0 0 35px rgba(168,85,247,.55);
+  animation:photoZoom .3s ease-out;
+}
+
+@keyframes photoZoom {
+  from {opacity:0;transform:scale(.82);}
+  to {opacity:1;transform:scale(1);}
+}
+
+.photo-close {
+  position:absolute;
+  top:20px;
+  right:24px;
+  width:44px;
+  height:44px;
+  border:1px solid var(--violet);
+  border-radius:50%;
+  background:#211332;
+  color:white;
+  font-size:27px;
+  cursor:pointer;
+}
+
 /* COMMON CARDS */
 
 .card-grid {
@@ -270,17 +357,72 @@ header {
   border:1px solid var(--border);
   border-radius:18px;
   transition:border-color .25s,box-shadow .25s,transform .25s;
+  position:relative;
+  overflow:hidden;
 }
 
-.glass-card:hover {
+.glass-card h3 {
+  margin:10px 0 6px;
+}
+
+.glass-card p {
+  color:var(--muted);
+  font-size:14px;
+}
+
+/* LIGHT SWEEP */
+
+.shine-card::after {
+  content:"";
+  position:absolute;
+  top:-80%;
+  left:-100%;
+  width:55%;
+  height:260%;
+  transform:rotate(25deg);
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.16),transparent);
+  pointer-events:none;
+  transition:left .7s ease;
+}
+
+.shine-card:hover::after,
+.shine-card.card-shine::after {
+  left:150%;
+}
+
+/* NEON GLOW */
+
+.shine-card:hover,
+.shine-card.card-shine {
+  border-color:#d8b4fe;
+  box-shadow:
+    0 0 12px rgba(168,85,247,.65),
+    0 0 28px rgba(168,85,247,.35),
+    inset 0 0 18px rgba(168,85,247,.12);
+}
+
+.shine-card:hover {
   transform:translateY(-6px);
-  border-color:var(--violet);
-  box-shadow:0 10px 28px rgba(168,85,247,.18);
 }
 
-.glass-card h3 { margin:10px 0 6px; }
+.shine-card.card-shine {
+  animation:neonTap .85s ease-out;
+}
 
-.glass-card p { color:var(--muted); font-size:14px; }
+@keyframes neonTap {
+  0% {box-shadow:0 0 0 rgba(168,85,247,0);}
+  45% {
+    box-shadow:
+      0 0 22px rgba(168,85,247,.9),
+      0 0 48px rgba(168,85,247,.5),
+      inset 0 0 22px rgba(168,85,247,.2);
+  }
+  100% {
+    box-shadow:
+      0 0 12px rgba(168,85,247,.35),
+      inset 0 0 10px rgba(168,85,247,.08);
+  }
+}
 
 /* ABOUT */
 
@@ -293,11 +435,18 @@ header {
   border-radius:20px;
 }
 
-.about-box p { color:var(--muted); margin-bottom:14px; }
+.about-box p {
+  color:var(--muted);
+  margin-bottom:14px;
+}
 
 /* CAREER */
 
-.timeline { max-width:800px; margin:auto; position:relative; }
+.timeline {
+  max-width:800px;
+  margin:auto;
+  position:relative;
+}
 
 .timeline::before {
   content:"";
@@ -309,7 +458,10 @@ header {
   background:linear-gradient(#a855f7,transparent);
 }
 
-.timeline-item { position:relative; padding:0 0 30px 45px; }
+.timeline-item {
+  position:relative;
+  padding:0 0 30px 45px;
+}
 
 .timeline-item::before {
   content:"";
@@ -323,9 +475,14 @@ header {
   border-radius:50%;
 }
 
-.year { color:var(--violet); font-size:13px; }
+.year {
+  color:var(--violet);
+  font-size:13px;
+}
 
-.timeline-item h3 { color:#e9d5ff; }
+.timeline-item h3 {
+  color:#e9d5ff;
+}
 
 /* SKILLS */
 
@@ -344,39 +501,30 @@ header {
   background:linear-gradient(145deg,#211332,#10091b);
   text-align:center;
   overflow:hidden;
-  animation:skillFloat 4s ease-in-out infinite;
   transition:border-color .3s,box-shadow .3s;
-}
-
-.skill-card:nth-child(2n) { animation-delay:.5s; }
-.skill-card:nth-child(3n) { animation-delay:1s; }
-
-.skill-card:hover {
-  border-color:#c084fc;
-  box-shadow:0 0 25px rgba(168,85,247,.28);
+  cursor:pointer;
 }
 
 .skill-icon {
-  width:54px;
-  height:54px;
+  width:58px;
+  height:58px;
   margin:0 auto 12px;
   display:grid;
   place-items:center;
   border-radius:15px;
   background:rgba(168,85,247,.17);
   color:#e9d5ff;
-  font-size:25px;
+  font-size:27px;
   border:1px solid rgba(192,132,252,.3);
+  box-shadow:0 0 12px rgba(168,85,247,.15);
 }
 
-.skill-card h3 { font-size:15px; color:#f3e8ff; }
-
-@keyframes skillFloat {
-  0%,100% { transform:translateY(0); }
-  50% { transform:translateY(-5px); }
+.skill-card h3 {
+  font-size:15px;
+  color:#f3e8ff;
 }
 
-/* TOOLS */
+/* TOOLS - BRAND LOGOS */
 
 .tools-grid {
   display:grid;
@@ -392,38 +540,92 @@ header {
   border:1px solid rgba(192,132,252,.25);
   background:linear-gradient(145deg,#251538,#10091b);
   transition:border-color .25s,box-shadow .25s,transform .25s;
-}
-
-.tool-card:hover {
-  transform:translateY(-7px) scale(1.02);
-  border-color:#c084fc;
-  box-shadow:0 0 25px rgba(168,85,247,.25);
+  cursor:pointer;
 }
 
 .tool-logo {
-  width:65px;
-  height:65px;
+  width:70px;
+  height:70px;
   margin:0 auto 13px;
   border-radius:17px;
   display:grid;
   place-items:center;
-  font-size:23px;
+  background:rgba(168,85,247,.10);
+  border:1px solid rgba(192,132,252,.3);
+  box-shadow:0 0 12px rgba(168,85,247,.15);
+  transition:filter .3s,transform .3s,box-shadow .3s;
+  overflow:hidden;
+}
+
+.tool-logo img {
+  width:42px;
+  height:42px;
+  object-fit:contain;
+  display:block;
+}
+
+.tool-fallback {
+  display:none;
+  font-size:22px;
   font-weight:900;
   color:#f3e8ff;
-  background:linear-gradient(145deg,#49216b,#1b1029);
-  border:1px solid rgba(192,132,252,.4);
-  box-shadow:0 0 15px rgba(168,85,247,.13);
-  animation:toolFloat 3s ease-in-out infinite;
 }
 
-.tool-card:nth-child(even) .tool-logo { animation-delay:.7s; }
-
-@keyframes toolFloat {
-  0%,100% { transform:translateY(0); }
-  50% { transform:translateY(-5px); }
+.tool-card h3 {
+  font-size:14px;
 }
 
-.tool-card h3 { font-size:14px; }
+.tool-card:hover .tool-logo,
+.tool-card.card-shine .tool-logo {
+  box-shadow:0 0 22px rgba(192,132,252,.5);
+  filter:drop-shadow(0 0 7px rgba(192,132,252,.5));
+  transform:scale(1.07);
+}
+
+/* INTERESTS */
+
+.interests-grid {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:18px;
+}
+
+.interest-card {
+  text-align:center;
+  padding:25px 18px;
+  border:1px solid rgba(192,132,252,.25);
+  border-radius:17px;
+  background:linear-gradient(145deg,#211332,#10091b);
+  cursor:pointer;
+  transition:border-color .3s,box-shadow .3s,transform .3s;
+  position:relative;
+  overflow:hidden;
+}
+
+.interest-icon {
+  width:58px;
+  height:58px;
+  display:grid;
+  place-items:center;
+  margin:0 auto 12px;
+  border-radius:16px;
+  background:rgba(168,85,247,.17);
+  border:1px solid rgba(192,132,252,.3);
+  color:#e9d5ff;
+  font-size:28px;
+  box-shadow:0 0 12px rgba(168,85,247,.15);
+}
+
+.interest-card h3 {
+  font-size:15px;
+  color:#f3e8ff;
+}
+
+.interest-card p {
+  color:var(--muted);
+  font-size:13px;
+  margin-top:7px;
+}
 
 /* EDUCATION */
 
@@ -447,7 +649,10 @@ header {
 
 /* WORK ACCESS */
 
-.project-card { cursor:pointer; text-align:center; }
+.project-card {
+  cursor:pointer;
+  text-align:center;
+}
 
 .project-icon {
   width:55px;
@@ -473,7 +678,9 @@ header {
   backdrop-filter:blur(10px);
 }
 
-.modal.show { display:flex; }
+.modal.show {
+  display:flex;
+}
 
 .modal-content {
   width:min(440px,100%);
@@ -485,11 +692,20 @@ header {
   box-shadow:0 0 35px rgba(168,85,247,.3);
 }
 
-.lock { font-size:50px; margin-bottom:10px; }
+.lock {
+  font-size:50px;
+  margin-bottom:10px;
+}
 
-.modal-content h2 { color:#e9d5ff; margin-bottom:12px; }
+.modal-content h2 {
+  color:#e9d5ff;
+  margin-bottom:12px;
+}
 
-.modal-content p { color:var(--muted); font-size:13px; }
+.modal-content p {
+  color:var(--muted);
+  font-size:13px;
+}
 
 .access-status {
   padding:10px;
@@ -509,7 +725,9 @@ header {
   margin:auto;
 }
 
-.contact-card { text-align:center; }
+.contact-card {
+  text-align:center;
+}
 
 .contact-icon {
   width:48px;
@@ -523,9 +741,12 @@ header {
   font-size:22px;
 }
 
-.contact-card a { color:#d8b4fe; overflow-wrap:anywhere; }
+.contact-card a {
+  color:#d8b4fe;
+  overflow-wrap:anywhere;
+}
 
-/* WORK ENQUIRY */
+/* ENQUIRY FORM */
 
 .enquiry-form {
   display:none;
@@ -537,7 +758,9 @@ header {
   background:linear-gradient(145deg,#211332,#10091b);
 }
 
-.enquiry-form.show { display:block; }
+.enquiry-form.show {
+  display:block;
+}
 
 .enquiry-form input {
   width:100%;
@@ -551,14 +774,20 @@ header {
   outline:none;
 }
 
-.enquiry-form input:focus { border-color:var(--violet); }
+.enquiry-form input:focus {
+  border-color:var(--violet);
+  box-shadow:0 0 12px rgba(168,85,247,.3);
+}
 
 .enquiry-form label {
   color:#d8b4fe;
   font-size:13px;
 }
 
-.enquiry-form button { width:100%; margin-top:8px; }
+.enquiry-form button {
+  width:100%;
+  margin-top:8px;
+}
 
 .reveal-number {
   display:none;
@@ -571,7 +800,9 @@ header {
   background:#160e23;
 }
 
-.reveal-number.show { display:block; }
+.reveal-number.show {
+  display:block;
+}
 
 .reveal-number a {
   display:inline-block;
@@ -580,6 +811,33 @@ header {
   font-size:20px;
   font-weight:bold;
 }
+
+/* CLICK SPARKLES */
+
+.sparkle {
+  position:fixed;
+  width:7px;
+  height:7px;
+  border-radius:50%;
+  pointer-events:none;
+  z-index:99999;
+  background:#f5e9ff;
+  box-shadow:0 0 6px #fff,0 0 12px #c084fc,0 0 22px #a855f7;
+  animation:sparkleFly .75s ease-out forwards;
+}
+
+@keyframes sparkleFly {
+  0% {
+    opacity:1;
+    transform:translate(0,0) scale(1);
+  }
+  100% {
+    opacity:0;
+    transform:translate(var(--x),var(--y)) scale(0);
+  }
+}
+
+/* FOOTER */
 
 footer {
   padding:30px 15px;
@@ -604,7 +862,9 @@ footer {
   cursor:pointer;
 }
 
-.back-top.visible { display:block; }
+.back-top.visible {
+  display:block;
+}
 
 /* MOBILE */
 
@@ -615,21 +875,38 @@ footer {
     gap:35px;
   }
 
-  .profile-frame { width:220px; grid-row:1; }
+  .profile-frame {
+    width:220px;
+    grid-row:1;
+  }
 
-  .hero p { margin-left:auto; margin-right:auto; }
+  .hero p {
+    margin-left:auto;
+    margin-right:auto;
+  }
 
-  .hero-buttons { justify-content:center; }
+  .hero-buttons {
+    justify-content:center;
+  }
 
-  .card-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .card-grid,
+  .skills-grid,
+  .interests-grid {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
 
-  .skills-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .tools-grid {
+    grid-template-columns:repeat(3,minmax(0,1fr));
+  }
 
-  .tools-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .menu-btn {
+    display:block;
+  }
 
-  .menu-btn { display:block; }
-
-  .nav { flex-wrap:wrap; padding:12px 0; }
+  .nav {
+    flex-wrap:wrap;
+    padding:12px 0;
+  }
 
   .nav-links {
     display:none;
@@ -640,9 +917,13 @@ footer {
     padding:12px 0;
   }
 
-  .nav-links.open { display:flex; }
+  .nav-links.open {
+    display:flex;
+  }
 
-  section { padding:60px 0; }
+  section {
+    padding:60px 0;
+  }
 }
 
 @media(max-width:430px) {
@@ -651,15 +932,27 @@ footer {
     gap:12px;
   }
 
-  .skills-grid { gap:12px; }
+  .skills-grid,
+  .interests-grid {
+    gap:12px;
+  }
 
-  .skill-card { padding:19px 10px; }
+  .skill-card,
+  .interest-card {
+    padding:19px 10px;
+  }
 
-  .tool-card { padding:20px 8px; }
+  .tool-card {
+    padding:20px 8px;
+  }
 
-  .about-box { padding:22px; }
+  .about-box {
+    padding:22px;
+  }
 
-  .contact-grid { grid-template-columns:1fr; }
+  .contact-grid {
+    grid-template-columns:1fr;
+  }
 }
 
 @media(prefers-reduced-motion:reduce) {
@@ -685,6 +978,7 @@ footer {
       <a href="#career">Career</a>
       <a href="#skills">Skills</a>
       <a href="#tools">Tools</a>
+      <a href="#interests">Interests</a>
       <a href="#education">Education</a>
       <a href="#work">Work</a>
       <a href="#contact">Contact</a>
@@ -711,15 +1005,21 @@ footer {
       </div>
     </div>
 
-    <div class="profile-frame">
+    <button class="profile-frame" type="button"
+            onclick="openPhoto()" aria-label="Zoom profile photo">
       <img src="profile.jpeg"
            alt="Arrem Giriteja, Visual Designer"
            class="profile-photo"
            onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
       <div class="profile-placeholder" style="display:none;">AG</div>
-    </div>
+    </button>
   </div>
 </section>
+
+<div class="photo-modal" id="photoModal" onclick="closePhotoOutside(event)">
+  <button class="photo-close" onclick="closePhoto()" aria-label="Close photo">×</button>
+  <img src="profile.jpeg" alt="Arrem Giriteja enlarged profile photo">
+</div>
 
 <section id="about">
   <div class="container">
@@ -785,15 +1085,50 @@ footer {
     <p class="section-subtitle">Creative and Professional Capabilities</p>
 
     <div class="skills-grid">
-      <div class="skill-card"><div class="skill-icon">✦</div><h3>Graphic Design</h3></div>
-      <div class="skill-card"><div class="skill-icon">◈</div><h3>Visual Communication</h3></div>
-      <div class="skill-card"><div class="skill-icon">▣</div><h3>Social Media Design</h3></div>
-      <div class="skill-card"><div class="skill-icon">⌘</div><h3>Web Design</h3></div>
-      <div class="skill-card"><div class="skill-icon">◇</div><h3>UI Design</h3></div>
-      <div class="skill-card"><div class="skill-icon">Aa</div><h3>Typography & Layout</h3></div>
-      <div class="skill-card"><div class="skill-icon">✧</div><h3>Branding</h3></div>
-      <div class="skill-card"><div class="skill-icon">▶</div><h3>Motion Graphics</h3></div>
-      <div class="skill-card"><div class="skill-icon">✺</div><h3>Creative Concepts</h3></div>
+      <div class="skill-card shine-card">
+        <div class="skill-icon">✎</div>
+        <h3>Graphic Design</h3>
+      </div>
+
+      <div class="skill-card shine-card">
+        <div class="skill-icon">◉</div>
+        <h3>Visual Communication</h3>
+      </div>
+
+      <div class="skill-card shine-card">
+        <div class="skill-icon">▤</div>
+        <h3>Social Media Design</h3>
+      </div>
+
+      <div class="skill-card shine-card">
+        <div class="skill-icon">⌘</div>
+        <h3>Web Design</h3>
+      </div>
+
+      <div class="skill-card shine-card">
+        <div class="skill-icon">▦</div>
+        <h3>UI Design</h3>
+      </div>
+
+      <div class="skill-card shine-card">
+        <div class="skill-icon">Aa</div>
+        <h3>Typography & Layout</h3>
+      </div>
+
+      <div class="skill-card shine-card">
+        <div class="skill-icon">◇</div>
+        <h3>Branding</h3>
+      </div>
+
+      <div class="skill-card shine-card">
+        <div class="skill-icon">▶</div>
+        <h3>Motion Graphics</h3>
+      </div>
+
+      <div class="skill-card shine-card">
+        <div class="skill-icon">✧</div>
+        <h3>Creative Concepts</h3>
+      </div>
     </div>
   </div>
 </section>
@@ -804,18 +1139,150 @@ footer {
     <p class="section-subtitle">Software and Creative Tools</p>
 
     <div class="tools-grid">
-      <div class="tool-card"><div class="tool-logo">Ps</div><h3>Photoshop</h3></div>
-      <div class="tool-card"><div class="tool-logo">Ai</div><h3>Illustrator</h3></div>
-      <div class="tool-card"><div class="tool-logo">Id</div><h3>InDesign</h3></div>
-      <div class="tool-card"><div class="tool-logo">Fi</div><h3>Figma</h3></div>
-      <div class="tool-card"><div class="tool-logo">Pr</div><h3>Premiere Pro</h3></div>
-      <div class="tool-card"><div class="tool-logo">Ae</div><h3>After Effects</h3></div>
-      <div class="tool-card"><div class="tool-logo">Ca</div><h3>Canva</h3></div>
-      <div class="tool-card"><div class="tool-logo">Lr</div><h3>Lightroom</h3></div>
-      <div class="tool-card"><div class="tool-logo">Xd</div><h3>Adobe XD</h3></div>
-      <div class="tool-card"><div class="tool-logo">C</div><h3>CorelDRAW</h3></div>
-      <div class="tool-card"><div class="tool-logo">B</div><h3>Blender</h3></div>
-      <div class="tool-card"><div class="tool-logo">S</div><h3>Sketch</h3></div>
+
+      <div class="tool-card shine-card">
+        <div class="tool-logo">
+          <img src="https://cdn.simpleicons.org/adobephotoshop/31A8FF" alt="Adobe Photoshop logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+          <span class="tool-fallback">Ps</span>
+        </div>
+        <h3>Photoshop</h3>
+      </div>
+
+      <div class="tool-card shine-card">
+        <div class="tool-logo">
+          <img src="https://cdn.simpleicons.org/adobeillustrator/FF9A00" alt="Adobe Illustrator logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+          <span class="tool-fallback">Ai</span>
+        </div>
+        <h3>Illustrator</h3>
+      </div>
+
+      <div class="tool-card shine-card">
+        <div class="tool-logo">
+          <img src="https://cdn.simpleicons.org/adobeindesign/FF3366" alt="Adobe InDesign logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+          <span class="tool-fallback">Id</span>
+        </div>
+        <h3>InDesign</h3>
+      </div>
+
+      <div class="tool-card shine-card">
+        <div class="tool-logo">
+          <img src="https://cdn.simpleicons.org/figma/F24E1E" alt="Figma logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+          <span class="tool-fallback">Fi</span>
+        </div>
+        <h3>Figma</h3>
+      </div>
+
+      <div class="tool-card shine-card">
+        <div class="tool-logo">
+          <img src="https://cdn.simpleicons.org/adobepremierepro/9999FF" alt="Adobe Premiere Pro logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+          <span class="tool-fallback">Pr</span>
+        </div>
+        <h3>Premiere Pro</h3>
+      </div>
+
+      <div class="tool-card shine-card">
+        <div class="tool-logo">
+          <img src="https://cdn.simpleicons.org/adobeaftereffects/9999FF" alt="Adobe After Effects logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+          <span class="tool-fallback">Ae</span>
+        </div>
+        <h3>After Effects</h3>
+      </div>
+
+      <div class="tool-card shine-card">
+        <div class="tool-logo">
+          <img src="https://cdn.simpleicons.org/canva/00C4CC" alt="Canva logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+          <span class="tool-fallback">Ca</span>
+        </div>
+        <h3>Canva</h3>
+      </div>
+
+      <div class="tool-card shine-card">
+        <div class="tool-logo">
+          <img src="https://cdn.simpleicons.org/adobelightroom/31A8FF" alt="Adobe Lightroom logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+          <span class="tool-fallback">Lr</span>
+        </div>
+        <h3>Lightroom</h3>
+      </div>
+
+      <div class="tool-card shine-card">
+        <div class="tool-logo">
+          <img src="https://cdn.simpleicons.org/adobexd/FF61F6" alt="Adobe XD logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+          <span class="tool-fallback">Xd</span>
+        </div>
+        <h3>Adobe XD</h3>
+      </div>
+
+      <div class="tool-card shine-card">
+        <div class="tool-logo">
+          <img src="https://cdn.simpleicons.org/coreldraw/00AEEF" alt="CorelDRAW logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+          <span class="tool-fallback">C</span>
+        </div>
+        <h3>CorelDRAW</h3>
+      </div>
+
+      <div class="tool-card shine-card">
+        <div class="tool-logo">
+          <img src="https://cdn.simpleicons.org/blender/EA7600" alt="Blender logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+          <span class="tool-fallback">B</span>
+        </div>
+        <h3>Blender</h3>
+      </div>
+
+      <div class="tool-card shine-card">
+        <div class="tool-logo">
+          <img src="https://cdn.simpleicons.org/sketch/F7B500" alt="Sketch logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+          <span class="tool-fallback">S</span>
+        </div>
+        <h3>Sketch</h3>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="interests">
+  <div class="container">
+    <h2 class="section-title">Creative <span class="gradient-text">Interests</span></h2>
+    <p class="section-subtitle">Creative Topics and Areas of Exploration</p>
+
+    <div class="interests-grid">
+
+      <div class="interest-card shine-card">
+        <div class="interest-icon">✦</div>
+        <h3>Creative Exploration</h3>
+        <p>Exploring fresh visual ideas and creative concepts.</p>
+      </div>
+
+      <div class="interest-card shine-card">
+        <div class="interest-icon">◈</div>
+        <h3>Digital Experiences</h3>
+        <p>Discovering modern digital and web experiences.</p>
+      </div>
+
+      <div class="interest-card shine-card">
+        <div class="interest-icon">▤</div>
+        <h3>Visual Trends</h3>
+        <p>Exploring new styles and visual design trends.</p>
+      </div>
+
+      <div class="interest-card shine-card">
+        <div class="interest-icon">⌘</div>
+        <h3>Design Technology</h3>
+        <p>Learning about creative tools and technology.</p>
+      </div>
+
+      <div class="interest-card shine-card">
+        <div class="interest-icon">▶</div>
+        <h3>Motion & Animation</h3>
+        <p>Exploring motion graphics and animation ideas.</p>
+      </div>
+
+      <div class="interest-card shine-card">
+        <div class="interest-icon">Aa</div>
+        <h3>Typography</h3>
+        <p>Exploring typography, layouts and visual balance.</p>
+      </div>
+
     </div>
   </div>
 </section>
@@ -825,7 +1292,7 @@ footer {
     <h2 class="section-title">My <span class="gradient-text">Education</span></h2>
     <p class="section-subtitle">Learning and Creative Foundation</p>
 
-    <div class="glass-card education-card">
+    <div class="glass-card education-card shine-card">
       <div class="education-icon">✦</div>
       <h3>Web & Multimedia Management</h3>
       <p>Arena Animation</p>
@@ -839,23 +1306,25 @@ footer {
     <p class="section-subtitle">Professional Work Access Information</p>
 
     <div class="card-grid">
-      <div class="glass-card project-card" onclick="openAccess()">
+
+      <div class="glass-card project-card shine-card" onclick="openAccess()">
         <div class="project-icon">▣</div>
         <h3>Professional Projects</h3>
         <p>Click to view access information</p>
       </div>
 
-      <div class="glass-card project-card" onclick="openAccess()">
+      <div class="glass-card project-card shine-card" onclick="openAccess()">
         <div class="project-icon">◈</div>
         <h3>Design Portfolio</h3>
         <p>Click to view access information</p>
       </div>
 
-      <div class="glass-card project-card" onclick="openAccess()">
+      <div class="glass-card project-card shine-card" onclick="openAccess()">
         <div class="project-icon">⌘</div>
         <h3>Company Work</h3>
         <p>Click to view access information</p>
       </div>
+
     </div>
 
     <p style="text-align:center;color:var(--muted);font-size:12px;margin-top:20px;">
@@ -883,13 +1352,13 @@ footer {
 
     <div class="contact-grid">
 
-      <div class="glass-card contact-card">
+      <div class="glass-card contact-card shine-card">
         <div class="contact-icon">✉</div>
         <h3>Email</h3>
         <a href="mailto:webworks511@gmail.com">webworks511@gmail.com</a>
       </div>
 
-      <div class="glass-card contact-card">
+      <div class="glass-card contact-card shine-card">
         <div class="contact-icon">☎</div>
         <h3>Phone</h3>
         <p style="color:var(--muted);margin:8px 0 15px;">
@@ -900,14 +1369,14 @@ footer {
         </button>
       </div>
 
-      <div class="glass-card contact-card">
+      <div class="glass-card contact-card shine-card">
         <div class="contact-icon">in</div>
         <h3>LinkedIn</h3>
         <a href="https://in.linkedin.com/in/giriteja-arrem-5113571aa"
            target="_blank" rel="noopener noreferrer">View LinkedIn Profile</a>
       </div>
 
-      <div class="glass-card contact-card">
+      <div class="glass-card contact-card shine-card">
         <div class="contact-icon">◎</div>
         <h3>Instagram</h3>
         <a href="https://www.instagram.com/madrox_tejaa/"
@@ -915,8 +1384,6 @@ footer {
       </div>
 
     </div>
-
-    <!-- WORK ENQUIRY FORM -->
 
     <div class="enquiry-form" id="enquiryForm">
       <h3 class="gradient-text">Work Enquiry</h3>
@@ -948,13 +1415,9 @@ footer {
       </button>
     </div>
 
-    <!-- CONTACT DETAILS REVEAL -->
-
     <div class="reveal-number" id="revealNumber">
       <h3 class="gradient-text">CONTACT UNLOCKED</h3>
-      <p style="color:var(--muted);">
-        Thank you for your interest!
-      </p>
+      <p style="color:var(--muted);">Thank you for your interest!</p>
       <a href="tel:+919502180670">+91 9502180670</a>
     </div>
 
@@ -973,6 +1436,9 @@ footer {
         aria-label="Back to top">↑</button>
 
 <script>
+
+/* MOBILE MENU */
+
 function toggleMenu() {
   document.getElementById("navLinks").classList.toggle("open");
 }
@@ -983,7 +1449,25 @@ document.querySelectorAll(".nav-links a").forEach(link => {
   });
 });
 
-/* WORK ACCESS MODAL */
+/* PHOTO ZOOM */
+
+function openPhoto() {
+  document.getElementById("photoModal").classList.add("show");
+  document.body.style.overflow="hidden";
+}
+
+function closePhoto() {
+  document.getElementById("photoModal").classList.remove("show");
+  document.body.style.overflow="";
+}
+
+function closePhotoOutside(event) {
+  if(event.target.id==="photoModal") {
+    closePhoto();
+  }
+}
+
+/* ACCESS MODAL */
 
 function openAccess() {
   document.getElementById("accessModal").classList.add("show");
@@ -1002,27 +1486,27 @@ function closeAccessOutside(event) {
 }
 
 document.addEventListener("keydown",event => {
-  if(event.key==="Escape") closeAccess();
+  if(event.key==="Escape") {
+    closeAccess();
+    closePhoto();
+  }
 });
 
-/* WHATSAPP WORK ENQUIRY */
+/* WHATSAPP ENQUIRY */
 
 function showEnquiry() {
-  document.getElementById("enquiryForm").classList.add("show");
-
-  document.getElementById("enquiryForm").scrollIntoView({
-    behavior:"smooth",
-    block:"center"
-  });
+  const form=document.getElementById("enquiryForm");
+  form.classList.add("show");
+  form.scrollIntoView({behavior:"smooth",block:"center"});
 }
 
 function sendEnquiry(event) {
   event.preventDefault();
 
-  const name = document.getElementById("visitorName").value.trim();
-  const phone = document.getElementById("visitorPhone").value.trim();
+  const name=document.getElementById("visitorName").value.trim();
+  const phone=document.getElementById("visitorPhone").value.trim();
 
-  if (!name || !phone) return;
+  if(!name || !phone) return;
 
   const message =
     "Hi, I am interested in work. My name is " +
@@ -1032,17 +1516,57 @@ function sendEnquiry(event) {
     "https://wa.me/919502180670?text=" +
     encodeURIComponent(message);
 
-  window.open(whatsappURL, "_blank");
+  window.open(whatsappURL,"_blank");
 }
 
 function revealContact() {
-  document.getElementById("revealNumber").classList.add("show");
-
-  document.getElementById("revealNumber").scrollIntoView({
-    behavior:"smooth",
-    block:"center"
-  });
+  const reveal=document.getElementById("revealNumber");
+  reveal.classList.add("show");
+  reveal.scrollIntoView({behavior:"smooth",block:"center"});
 }
+
+/* CLICK SPARKLES */
+
+document.addEventListener("click",function(event) {
+
+  if(window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    return;
+  }
+
+  const colors=["#ffffff","#e9d5ff","#c084fc","#d946ef"];
+
+  for(let i=0;i<9;i++) {
+    const sparkle=document.createElement("span");
+    sparkle.className="sparkle";
+
+    const angle=(Math.PI*2*i)/9;
+    const distance=25+Math.random()*45;
+
+    sparkle.style.left=event.clientX+"px";
+    sparkle.style.top=event.clientY+"px";
+    sparkle.style.setProperty("--x",Math.cos(angle)*distance+"px");
+    sparkle.style.setProperty("--y",Math.sin(angle)*distance+"px");
+    sparkle.style.background=colors[i%colors.length];
+
+    document.body.appendChild(sparkle);
+
+    setTimeout(() => sparkle.remove(),800);
+  }
+});
+
+/* NEON TAP EFFECT */
+
+document.querySelectorAll(".shine-card").forEach(card => {
+  card.addEventListener("click",function() {
+    this.classList.remove("card-shine");
+    void this.offsetWidth;
+    this.classList.add("card-shine");
+
+    setTimeout(() => {
+      this.classList.remove("card-shine");
+    },900);
+  });
+});
 
 /* BACK TO TOP */
 
@@ -1052,7 +1576,10 @@ window.addEventListener("scroll",() => {
   );
 });
 
+/* CURRENT YEAR */
+
 document.getElementById("year").textContent=new Date().getFullYear();
+
 </script>
 
 </body>
