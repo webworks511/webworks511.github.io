@@ -129,6 +129,7 @@ section { padding:80px 0; }
   background:rgba(168,85,247,.12);
   transition:background .25s,box-shadow .25s;
   cursor:pointer;
+  font-size:14px;
 }
 
 .btn:hover {
@@ -524,6 +525,62 @@ header {
 
 .contact-card a { color:#d8b4fe; overflow-wrap:anywhere; }
 
+/* WORK ENQUIRY */
+
+.enquiry-form {
+  display:none;
+  max-width:480px;
+  margin:25px auto 0;
+  padding:25px;
+  border:1px solid var(--border);
+  border-radius:18px;
+  background:linear-gradient(145deg,#211332,#10091b);
+}
+
+.enquiry-form.show { display:block; }
+
+.enquiry-form input {
+  width:100%;
+  padding:13px;
+  margin:9px 0 15px;
+  border:1px solid var(--border);
+  border-radius:9px;
+  background:#090512;
+  color:white;
+  font-size:15px;
+  outline:none;
+}
+
+.enquiry-form input:focus { border-color:var(--violet); }
+
+.enquiry-form label {
+  color:#d8b4fe;
+  font-size:13px;
+}
+
+.enquiry-form button { width:100%; margin-top:8px; }
+
+.reveal-number {
+  display:none;
+  max-width:480px;
+  margin:20px auto;
+  padding:22px;
+  text-align:center;
+  border:1px solid var(--purple);
+  border-radius:16px;
+  background:#160e23;
+}
+
+.reveal-number.show { display:block; }
+
+.reveal-number a {
+  display:inline-block;
+  margin-top:10px;
+  color:#d8b4fe;
+  font-size:20px;
+  font-weight:bold;
+}
+
 footer {
   padding:30px 15px;
   text-align:center;
@@ -639,20 +696,15 @@ footer {
 
 <section class="hero" id="home">
   <div class="container hero-content">
-
     <div>
       <div class="eyebrow">WELCOME TO MY DIGITAL SPACE</div>
-
       <h1>ARREM <span class="gradient-text">GIRITEJA</span></h1>
-
       <h2 class="gradient-text">Visual Designer</h2>
-
       <p>
         Arrem Giriteja is a Visual Designer at IBM based in Hyderabad,
         Telangana. Explore a professional journey across graphic design
         and web design, along with creative skills, design tools and education.
       </p>
-
       <div class="hero-buttons">
         <a href="#about" class="btn">Explore Portfolio</a>
         <a href="#contact" class="btn">Contact Me</a>
@@ -664,16 +716,13 @@ footer {
            alt="Arrem Giriteja, Visual Designer"
            class="profile-photo"
            onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-
       <div class="profile-placeholder" style="display:none;">AG</div>
     </div>
-
   </div>
 </section>
 
 <section id="about">
   <div class="container">
-
     <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
     <p class="section-subtitle">Professional Biography of Arrem Giriteja</p>
 
@@ -683,32 +732,26 @@ footer {
         Telangana, India. My professional experience includes graphic design,
         web design and digital creative work.
       </p>
-
       <p>
         My professional journey includes Outline Media Pvt. Ltd.,
         Hyderabad GCC S, HighRadius and IBM.
       </p>
-
       <p>
         I enjoy exploring creative ideas, visual communication,
         digital experiences and modern design technologies.
       </p>
-
       <p><strong class="gradient-text">Current Role:</strong> Visual Designer at IBM</p>
       <p><strong class="gradient-text">Location:</strong> Hyderabad & Warangal, Telangana, India</p>
     </div>
-
   </div>
 </section>
 
 <section id="career">
   <div class="container">
-
     <h2 class="section-title">Career <span class="gradient-text">Journey</span></h2>
     <p class="section-subtitle">Professional Experience of Arrem Giriteja</p>
 
     <div class="timeline">
-
       <div class="timeline-item">
         <div class="year">2025 – Present</div>
         <h3>IBM</h3>
@@ -732,76 +775,35 @@ footer {
         <h3>Outline Media Pvt. Ltd.</h3>
         <p>Graphic Designer</p>
       </div>
-
     </div>
   </div>
 </section>
 
 <section id="skills">
   <div class="container">
-
     <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
     <p class="section-subtitle">Creative and Professional Capabilities</p>
 
     <div class="skills-grid">
-
-      <div class="skill-card">
-        <div class="skill-icon">✦</div>
-        <h3>Graphic Design</h3>
-      </div>
-
-      <div class="skill-card">
-        <div class="skill-icon">◈</div>
-        <h3>Visual Communication</h3>
-      </div>
-
-      <div class="skill-card">
-        <div class="skill-icon">▣</div>
-        <h3>Social Media Design</h3>
-      </div>
-
-      <div class="skill-card">
-        <div class="skill-icon">⌘</div>
-        <h3>Web Design</h3>
-      </div>
-
-      <div class="skill-card">
-        <div class="skill-icon">◇</div>
-        <h3>UI Design</h3>
-      </div>
-
-      <div class="skill-card">
-        <div class="skill-icon">Aa</div>
-        <h3>Typography & Layout</h3>
-      </div>
-
-      <div class="skill-card">
-        <div class="skill-icon">✧</div>
-        <h3>Branding</h3>
-      </div>
-
-      <div class="skill-card">
-        <div class="skill-icon">▶</div>
-        <h3>Motion Graphics</h3>
-      </div>
-
-      <div class="skill-card">
-        <div class="skill-icon">✺</div>
-        <h3>Creative Concepts</h3>
-      </div>
-
+      <div class="skill-card"><div class="skill-icon">✦</div><h3>Graphic Design</h3></div>
+      <div class="skill-card"><div class="skill-icon">◈</div><h3>Visual Communication</h3></div>
+      <div class="skill-card"><div class="skill-icon">▣</div><h3>Social Media Design</h3></div>
+      <div class="skill-card"><div class="skill-icon">⌘</div><h3>Web Design</h3></div>
+      <div class="skill-card"><div class="skill-icon">◇</div><h3>UI Design</h3></div>
+      <div class="skill-card"><div class="skill-icon">Aa</div><h3>Typography & Layout</h3></div>
+      <div class="skill-card"><div class="skill-icon">✧</div><h3>Branding</h3></div>
+      <div class="skill-card"><div class="skill-icon">▶</div><h3>Motion Graphics</h3></div>
+      <div class="skill-card"><div class="skill-icon">✺</div><h3>Creative Concepts</h3></div>
     </div>
   </div>
 </section>
 
 <section id="tools">
   <div class="container">
-
     <h2 class="section-title">Design <span class="gradient-text">Toolkit</span></h2>
     <p class="section-subtitle">Software and Creative Tools</p>
 
     <div class="tools-grid">
-
       <div class="tool-card"><div class="tool-logo">Ps</div><h3>Photoshop</h3></div>
       <div class="tool-card"><div class="tool-logo">Ai</div><h3>Illustrator</h3></div>
       <div class="tool-card"><div class="tool-logo">Id</div><h3>InDesign</h3></div>
@@ -814,14 +816,12 @@ footer {
       <div class="tool-card"><div class="tool-logo">C</div><h3>CorelDRAW</h3></div>
       <div class="tool-card"><div class="tool-logo">B</div><h3>Blender</h3></div>
       <div class="tool-card"><div class="tool-logo">S</div><h3>Sketch</h3></div>
-
     </div>
   </div>
 </section>
 
 <section id="education">
   <div class="container">
-
     <h2 class="section-title">My <span class="gradient-text">Education</span></h2>
     <p class="section-subtitle">Learning and Creative Foundation</p>
 
@@ -830,18 +830,15 @@ footer {
       <h3>Web & Multimedia Management</h3>
       <p>Arena Animation</p>
     </div>
-
   </div>
 </section>
 
 <section id="work">
   <div class="container">
-
     <h2 class="section-title">Selected <span class="gradient-text">Work</span></h2>
     <p class="section-subtitle">Professional Work Access Information</p>
 
     <div class="card-grid">
-
       <div class="glass-card project-card" onclick="openAccess()">
         <div class="project-icon">▣</div>
         <h3>Professional Projects</h3>
@@ -859,36 +856,28 @@ footer {
         <h3>Company Work</h3>
         <p>Click to view access information</p>
       </div>
-
     </div>
 
     <p style="text-align:center;color:var(--muted);font-size:12px;margin-top:20px;">
       Selected professional work is not displayed publicly here.
     </p>
-
   </div>
 </section>
 
 <div class="modal" id="accessModal" onclick="closeAccessOutside(event)">
   <div class="modal-content">
-
     <div class="lock">🔒</div>
     <h2>ACCESS RESTRICTED</h2>
     <p>ONLY AUTHORISED PERSONNEL CAN ACCESS THIS PROJECT</p>
-
     <div class="access-status">ACCESS DENIED</div>
-
     <p>This is a visual access notice. It does not authenticate visitors or protect project files.</p>
-
     <br>
     <button class="btn" onclick="closeAccess()">UNDERSTOOD</button>
-
   </div>
 </div>
 
 <section id="contact">
   <div class="container">
-
     <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
     <p class="section-subtitle">Contact Arrem Giriteja</p>
 
@@ -903,7 +892,12 @@ footer {
       <div class="glass-card contact-card">
         <div class="contact-icon">☎</div>
         <h3>Phone</h3>
-        <a href="tel:+919502180670">+91 9502180670</a>
+        <p style="color:var(--muted);margin:8px 0 15px;">
+          Interested in working together?
+        </p>
+        <button class="btn" onclick="showEnquiry()">
+          TAP HERE TO CONTACT
+        </button>
       </div>
 
       <div class="glass-card contact-card">
@@ -921,6 +915,49 @@ footer {
       </div>
 
     </div>
+
+    <!-- WORK ENQUIRY FORM -->
+
+    <div class="enquiry-form" id="enquiryForm">
+      <h3 class="gradient-text">Work Enquiry</h3>
+      <p style="color:var(--muted);font-size:13px;margin-bottom:15px;">
+        Enter your details to contact me on WhatsApp.
+      </p>
+
+      <form onsubmit="sendEnquiry(event)">
+        <label for="visitorName">Your Name</label>
+        <input id="visitorName" type="text"
+               placeholder="Enter your name" maxlength="80" required>
+
+        <label for="visitorPhone">Your Mobile Number</label>
+        <input id="visitorPhone" type="tel"
+               placeholder="Enter your mobile number"
+               required pattern="[0-9+() -]{7,20}" maxlength="20">
+
+        <button class="btn" type="submit">
+          SEND ENQUIRY ON WHATSAPP
+        </button>
+      </form>
+
+      <p style="color:var(--muted);font-size:12px;margin-top:14px;">
+        After sending your WhatsApp message, return here and confirm below.
+      </p>
+
+      <button class="btn" onclick="revealContact()">
+        I'VE SENT THE MESSAGE
+      </button>
+    </div>
+
+    <!-- CONTACT DETAILS REVEAL -->
+
+    <div class="reveal-number" id="revealNumber">
+      <h3 class="gradient-text">CONTACT UNLOCKED</h3>
+      <p style="color:var(--muted);">
+        Thank you for your interest!
+      </p>
+      <a href="tel:+919502180670">+91 9502180670</a>
+    </div>
+
   </div>
 </section>
 
@@ -946,6 +983,8 @@ document.querySelectorAll(".nav-links a").forEach(link => {
   });
 });
 
+/* WORK ACCESS MODAL */
+
 function openAccess() {
   document.getElementById("accessModal").classList.add("show");
   document.body.style.overflow="hidden";
@@ -965,6 +1004,47 @@ function closeAccessOutside(event) {
 document.addEventListener("keydown",event => {
   if(event.key==="Escape") closeAccess();
 });
+
+/* WHATSAPP WORK ENQUIRY */
+
+function showEnquiry() {
+  document.getElementById("enquiryForm").classList.add("show");
+
+  document.getElementById("enquiryForm").scrollIntoView({
+    behavior:"smooth",
+    block:"center"
+  });
+}
+
+function sendEnquiry(event) {
+  event.preventDefault();
+
+  const name = document.getElementById("visitorName").value.trim();
+  const phone = document.getElementById("visitorPhone").value.trim();
+
+  if (!name || !phone) return;
+
+  const message =
+    "Hi, I am interested in work. My name is " +
+    name + ". My contact number is " + phone + ".";
+
+  const whatsappURL =
+    "https://wa.me/919502180670?text=" +
+    encodeURIComponent(message);
+
+  window.open(whatsappURL, "_blank");
+}
+
+function revealContact() {
+  document.getElementById("revealNumber").classList.add("show");
+
+  document.getElementById("revealNumber").scrollIntoView({
+    behavior:"smooth",
+    block:"center"
+  });
+}
+
+/* BACK TO TOP */
 
 window.addEventListener("scroll",() => {
   document.getElementById("backTop").classList.toggle(
