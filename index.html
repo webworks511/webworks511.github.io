@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -24,34 +25,27 @@
 <meta name="twitter:title" content="Arrem Giriteja – Visual Designer">
 <meta name="twitter:description" content="Portfolio and professional career journey of Arrem Giriteja.">
 <meta name="twitter:image" content="https://webworks511.github.io/profile.jpeg">
+
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "@id": "https://webworks511.github.io/#person",
-  "name": "Arrem Giriteja",
-  "url": "https://webworks511.github.io/",
-  "image": "https://webworks511.github.io/profile.jpeg",
-  "jobTitle": "Visual Designer",
-  "description": "Arrem Giriteja is a Visual Designer at IBM with professional experience in graphic design and web design.",
-  "worksFor": {
-    "@type": "Organization",
-    "name": "IBM"
-  },
-  "alumniOf": {
-    "@type": "EducationalOrganization",
-    "name": "Arena Animation"
-  },
-  "homeLocation": {
-    "@type": "Place",
-    "name": "Hyderabad, Telangana, India"
-  },
-  "sameAs": [
+  "@context":"https://schema.org",
+  "@type":"Person",
+  "@id":"https://webworks511.github.io/#person",
+  "name":"Arrem Giriteja",
+  "url":"https://webworks511.github.io/",
+  "image":"https://webworks511.github.io/profile.jpeg",
+  "jobTitle":"Visual Designer",
+  "description":"Arrem Giriteja is a Visual Designer at IBM with professional experience in graphic design and web design.",
+  "worksFor":{"@type":"Organization","name":"IBM"},
+  "alumniOf":{"@type":"EducationalOrganization","name":"Arena Animation"},
+  "homeLocation":{"@type":"Place","name":"Hyderabad, Telangana, India"},
+  "sameAs":[
     "https://in.linkedin.com/in/giriteja-arrem-5113571aa",
     "https://www.instagram.com/madrox_tejaa/"
   ]
 }
 </script>
+
 <style>
 :root {
   --bg:#090512;
@@ -62,902 +56,400 @@
   --muted:#b6a9c8;
   --border:rgba(192,132,252,.24);
 }
-* {
-  margin:0;
-  padding:0;
-  box-sizing:border-box;
-}
-html {
-  scroll-behavior:smooth;
-  overflow-x:clip;
-}
+* {margin:0;padding:0;box-sizing:border-box;}
+html {scroll-behavior:smooth;overflow-x:clip;}
 body {
-  width:100%;
-  max-width:100%;
-  overflow-x:clip;
-  background:var(--bg);
-  color:var(--text);
-  font-family:Arial,Helvetica,sans-serif;
-  line-height:1.7;
+  width:100%;max-width:100%;overflow-x:clip;
+  background:var(--bg);color:var(--text);
+  font-family:Arial,Helvetica,sans-serif;line-height:1.7;
 }
 body::before {
-  content:"";
-  position:fixed;
-  inset:0;
-  z-index:-1;
-  pointer-events:none;
+  content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
   background:
     radial-gradient(circle at 15% 20%,rgba(126,34,206,.15),transparent 35%),
     radial-gradient(circle at 85% 75%,rgba(168,85,247,.12),transparent 35%);
 }
-a {
-  color:inherit;
-  text-decoration:none;
-}
-button {
-  font-family:inherit;
-}
-.container {
-  width:min(1120px,90%);
-  margin:auto;
-}
-section {
-  padding:80px 0;
-}
+a {color:inherit;text-decoration:none;}
+button {font-family:inherit;}
+.container {width:min(1120px,90%);margin:auto;}
+section {padding:80px 0;}
 .gradient-text {
   background:linear-gradient(90deg,#c084fc,#f0abfc,#a855f7);
-  -webkit-background-clip:text;
-  background-clip:text;
-  color:transparent;
+  -webkit-background-clip:text;background-clip:text;color:transparent;
 }
-.section-title {
-  font-size:clamp(28px,4vw,42px);
-  text-align:center;
-  margin-bottom:12px;
-}
-.section-subtitle {
-  color:var(--muted);
-  text-align:center;
-  margin-bottom:40px;
-}
+.section-title {font-size:clamp(28px,4vw,42px);text-align:center;margin-bottom:12px;}
+.section-subtitle {color:var(--muted);text-align:center;margin-bottom:40px;}
 .btn {
-  display:inline-block;
-  padding:12px 23px;
-  border:1px solid var(--purple);
-  border-radius:30px;
-  color:white;
-  background:rgba(168,85,247,.12);
+  display:inline-block;padding:12px 23px;border:1px solid var(--purple);
+  border-radius:30px;color:white;background:rgba(168,85,247,.12);
   transition:background .25s,box-shadow .25s,transform .25s;
-  cursor:pointer;
-  font-size:14px;
+  cursor:pointer;font-size:14px;
 }
-.btn:hover {
-  background:var(--purple);
-  box-shadow:0 0 20px rgba(168,85,247,.4);
-}
+.btn:hover {background:var(--purple);box-shadow:0 0 20px rgba(168,85,247,.4);}
+
 /* NAVIGATION */
 header {
-  position:sticky;
-  top:0;
-  z-index:100;
-  background:rgba(9,5,18,.94);
-  border-bottom:1px solid var(--border);
-  backdrop-filter:blur(12px);
+  position:sticky;top:0;z-index:100;background:rgba(9,5,18,.94);
+  border-bottom:1px solid var(--border);backdrop-filter:blur(12px);
 }
-.nav {
-  min-height:70px;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:15px;
-}
-.logo {
-  font-size:22px;
-  font-weight:900;
-  color:var(--violet);
-}
-.nav-links {
-  display:flex;
-  align-items:center;
-  gap:20px;
-}
-.nav-links a {
-  font-size:13px;
-  color:var(--muted);
-  transition:color .2s;
-}
-.nav-links a:hover {
-  color:var(--violet);
-}
+.nav {min-height:70px;display:flex;justify-content:space-between;align-items:center;gap:15px;}
+.logo {font-size:22px;font-weight:900;color:var(--violet);}
+.nav-links {display:flex;align-items:center;gap:20px;}
+.nav-links a {font-size:13px;color:var(--muted);transition:color .2s;}
+.nav-links a:hover {color:var(--violet);}
 .menu-btn {
-  display:none;
-  color:white;
-  background:transparent;
-  border:1px solid var(--border);
-  border-radius:8px;
-  padding:8px 12px;
-  cursor:pointer;
+  display:none;color:white;background:transparent;border:1px solid var(--border);
+  border-radius:8px;padding:8px 12px;cursor:pointer;
 }
+
 /* HERO */
-.hero {
-  min-height:82vh;
-  display:flex;
-  align-items:center;
-  padding:65px 0;
-}
-.hero-content {
-  display:grid;
-  grid-template-columns:1.3fr .7fr;
-  align-items:center;
-  gap:50px;
-}
-.eyebrow {
-  color:var(--violet);
-  letter-spacing:4px;
-  font-size:12px;
-  margin-bottom:18px;
-}
-.hero h1 {
-  font-size:clamp(38px,6vw,68px);
-  line-height:1.15;
-  margin-bottom:12px;
-}
-.hero h2 {
-  font-size:25px;
-  margin-bottom:18px;
-}
-.hero p {
-  color:var(--muted);
-  max-width:560px;
-  margin-bottom:25px;
-}
-.hero-buttons {
-  display:flex;
-  flex-wrap:wrap;
-  gap:12px;
-}
+.hero {min-height:82vh;display:flex;align-items:center;padding:65px 0;}
+.hero-content {display:grid;grid-template-columns:1.3fr .7fr;align-items:center;gap:50px;}
+.eyebrow {color:var(--violet);letter-spacing:4px;font-size:12px;margin-bottom:18px;}
+.hero h1 {font-size:clamp(38px,6vw,68px);line-height:1.15;margin-bottom:12px;}
+.hero h2 {font-size:25px;margin-bottom:18px;}
+.hero p {color:var(--muted);max-width:560px;margin-bottom:25px;}
+.hero-buttons {display:flex;flex-wrap:wrap;gap:12px;}
+
 /* PROFILE PHOTO */
 .profile-frame {
-  width:min(300px,100%);
-  aspect-ratio:1;
-  margin:auto;
-  padding:8px;
-  border:0;
-  border-radius:50%;
-  background:linear-gradient(135deg,#a855f7,#2e1065,#e879f9);
-  box-shadow:0 0 35px rgba(168,85,247,.3);
-  cursor:zoom-in;
+  width:min(300px,100%);aspect-ratio:1;margin:auto;padding:8px;border:0;
+  border-radius:50%;background:linear-gradient(135deg,#a855f7,#2e1065,#e879f9);
+  box-shadow:0 0 35px rgba(168,85,247,.3);cursor:zoom-in;
   transition:box-shadow .3s,transform .3s;
 }
-.profile-frame:hover {
-  box-shadow:0 0 45px rgba(168,85,247,.65);
-  transform:scale(1.025);
-}
+.profile-frame:hover {box-shadow:0 0 45px rgba(168,85,247,.65);transform:scale(1.025);}
 .profile-photo {
-  width:100%;
-  height:100%;
-  display:block;
-  object-fit:cover;
-  border-radius:50%;
-  border:4px solid #160e23;
+  width:100%;height:100%;display:block;object-fit:cover;
+  border-radius:50%;border:4px solid #160e23;
 }
 .profile-placeholder {
-  height:100%;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  border-radius:50%;
-  background:#211332;
-  color:#d8b4fe;
-  font-size:60px;
-  font-weight:bold;
+  height:100%;display:flex;align-items:center;justify-content:center;
+  border-radius:50%;background:#211332;color:#d8b4fe;font-size:60px;font-weight:bold;
 }
-/* PHOTO ZOOM */
+
+/* PHOTO MODAL */
 .photo-modal {
-  display:none;
-  position:fixed;
-  inset:0;
-  z-index:2000;
-  align-items:center;
-  justify-content:center;
-  padding:20px;
-  background:rgba(0,0,0,.92);
+  display:none;position:fixed;inset:0;z-index:2000;align-items:center;
+  justify-content:center;padding:20px;background:rgba(0,0,0,.92);
   backdrop-filter:blur(12px);
 }
-.photo-modal.show {
-  display:flex;
-}
+.photo-modal.show {display:flex;}
 .photo-modal img {
-  display:block;
-  max-width:min(90vw,600px);
-  max-height:82vh;
-  object-fit:contain;
-  border-radius:18px;
-  border:2px solid rgba(192,132,252,.75);
-  box-shadow:0 0 35px rgba(168,85,247,.55);
-  animation:photoZoom .3s ease-out;
+  display:block;max-width:min(90vw,600px);max-height:82vh;object-fit:contain;
+  border-radius:18px;border:2px solid rgba(192,132,252,.75);
+  box-shadow:0 0 35px rgba(168,85,247,.55);animation:photoZoom .3s ease-out;
 }
 @keyframes photoZoom {
   from {opacity:0;transform:scale(.82);}
   to {opacity:1;transform:scale(1);}
 }
 .photo-close {
-  position:absolute;
-  top:20px;
-  right:24px;
-  width:44px;
-  height:44px;
-  border:1px solid var(--violet);
-  border-radius:50%;
-  background:#211332;
-  color:white;
-  font-size:27px;
-  cursor:pointer;
+  position:absolute;top:20px;right:24px;width:44px;height:44px;
+  border:1px solid var(--violet);border-radius:50%;
+  background:#211332;color:white;font-size:27px;cursor:pointer;
 }
+
 /* COMMON CARDS */
-.card-grid {
-  display:grid;
-  grid-template-columns:repeat(3,minmax(0,1fr));
-  gap:20px;
-}
+.card-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;}
 .glass-card {
-  min-width:0;
-  padding:24px;
+  min-width:0;padding:24px;
   background:linear-gradient(145deg,rgba(37,22,55,.9),rgba(16,9,27,.95));
-  border:1px solid var(--border);
-  border-radius:18px;
+  border:1px solid var(--border);border-radius:18px;
   transition:border-color .25s,box-shadow .25s,transform .25s;
-  position:relative;
-  overflow:hidden;
+  position:relative;overflow:hidden;
 }
-.glass-card h3 {
-  margin:10px 0 6px;
-}
-.glass-card p {
-  color:var(--muted);
-  font-size:14px;
-}
+.glass-card h3 {margin:10px 0 6px;}
+.glass-card p {color:var(--muted);font-size:14px;}
+
 /* LIGHT SWEEP */
 .shine-card::after {
-  content:"";
-  position:absolute;
-  top:-80%;
-  left:-100%;
-  width:55%;
-  height:260%;
+  content:"";position:absolute;top:-80%;left:-100%;width:55%;height:260%;
   transform:rotate(25deg);
   background:linear-gradient(90deg,transparent,rgba(255,255,255,.16),transparent);
-  pointer-events:none;
-  transition:left .7s ease;
+  pointer-events:none;transition:left .7s ease;
 }
-.shine-card:hover::after,
-.shine-card.card-shine::after {
-  left:150%;
-}
+.shine-card:hover::after,.shine-card.card-shine::after {left:150%;}
+
 /* NEON GLOW */
-.shine-card:hover,
-.shine-card.card-shine {
+.shine-card:hover,.shine-card.card-shine {
   border-color:#d8b4fe;
-  box-shadow:
-    0 0 12px rgba(168,85,247,.65),
-    0 0 28px rgba(168,85,247,.35),
-    inset 0 0 18px rgba(168,85,247,.12);
+  box-shadow:0 0 12px rgba(168,85,247,.65),0 0 28px rgba(168,85,247,.35),
+  inset 0 0 18px rgba(168,85,247,.12);
 }
-.shine-card:hover {
-  transform:translateY(-6px);
-}
-.shine-card.card-shine {
-  animation:neonTap .85s ease-out;
-}
+.shine-card:hover {transform:translateY(-6px);}
+.shine-card.card-shine {animation:neonTap .85s ease-out;}
 @keyframes neonTap {
   0% {box-shadow:0 0 0 rgba(168,85,247,0);}
-  45% {
-    box-shadow:
-      0 0 22px rgba(168,85,247,.9),
-      0 0 48px rgba(168,85,247,.5),
-      inset 0 0 22px rgba(168,85,247,.2);
-  }
-  100% {
-    box-shadow:
-      0 0 12px rgba(168,85,247,.35),
-      inset 0 0 10px rgba(168,85,247,.08);
-  }
+  45% {box-shadow:0 0 22px rgba(168,85,247,.9),0 0 48px rgba(168,85,247,.5),inset 0 0 22px rgba(168,85,247,.2);}
+  100% {box-shadow:0 0 12px rgba(168,85,247,.35),inset 0 0 10px rgba(168,85,247,.08);}
 }
+
 /* ABOUT */
 .about-box {
-  max-width:850px;
-  margin:auto;
-  padding:32px;
-  background:rgba(20,13,32,.8);
-  border:1px solid var(--border);
-  border-radius:20px;
+  max-width:850px;margin:auto;padding:32px;background:rgba(20,13,32,.8);
+  border:1px solid var(--border);border-radius:20px;
 }
-.about-box p {
-  color:var(--muted);
-  margin-bottom:14px;
-}
+.about-box p {color:var(--muted);margin-bottom:14px;}
+
 /* CAREER */
-.timeline {
-  max-width:800px;
-  margin:auto;
-  position:relative;
-}
+.timeline {max-width:800px;margin:auto;position:relative;}
 .timeline::before {
-  content:"";
-  position:absolute;
-  top:0;
-  bottom:0;
-  left:12px;
-  width:2px;
+  content:"";position:absolute;top:0;bottom:0;left:12px;width:2px;
   background:linear-gradient(#a855f7,transparent);
 }
-.timeline-item {
-  position:relative;
-  padding:0 0 30px 45px;
-}
+.timeline-item {position:relative;padding:0 0 30px 45px;}
 .timeline-item::before {
-  content:"";
-  position:absolute;
-  left:5px;
-  top:8px;
-  width:16px;
-  height:16px;
-  background:#a855f7;
-  border:3px solid #211332;
-  border-radius:50%;
+  content:"";position:absolute;left:5px;top:8px;width:16px;height:16px;
+  background:#a855f7;border:3px solid #211332;border-radius:50%;
 }
-.year {
-  color:var(--violet);
-  font-size:13px;
-}
-.timeline-item h3 {
-  color:#e9d5ff;
-}
+.year {color:var(--violet);font-size:13px;}
+.timeline-item h3 {color:#e9d5ff;}
+
 /* SKILLS */
-.skills-grid {
-  display:grid;
-  grid-template-columns:repeat(3,minmax(0,1fr));
-  gap:18px;
-}
+.skills-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;}
 .skill-card {
-  min-width:0;
-  position:relative;
-  padding:24px 18px;
-  border:1px solid rgba(192,132,252,.25);
-  border-radius:17px;
-  background:linear-gradient(145deg,#211332,#10091b);
-  text-align:center;
-  overflow:hidden;
-  transition:border-color .3s,box-shadow .3s;
-  cursor:pointer;
+  min-width:0;position:relative;padding:24px 18px;
+  border:1px solid rgba(192,132,252,.25);border-radius:17px;
+  background:linear-gradient(145deg,#211332,#10091b);text-align:center;
+  overflow:hidden;transition:border-color .3s,box-shadow .3s;cursor:pointer;
 }
 .skill-icon {
-  width:58px;
-  height:58px;
-  margin:0 auto 12px;
-  display:grid;
-  place-items:center;
-  border-radius:15px;
-  background:rgba(168,85,247,.17);
-  color:#e9d5ff;
-  font-size:27px;
-  border:1px solid rgba(192,132,252,.3);
+  width:58px;height:58px;margin:0 auto 12px;display:grid;place-items:center;
+  border-radius:15px;background:rgba(168,85,247,.17);color:#e9d5ff;
+  font-size:27px;border:1px solid rgba(192,132,252,.3);
   box-shadow:0 0 12px rgba(168,85,247,.15);
 }
-.skill-card h3 {
-  font-size:15px;
-  color:#f3e8ff;
-}
-/* TOOLS - BRAND LOGOS */
-.tools-grid {
-  display:grid;
-  grid-template-columns:repeat(4,minmax(0,1fr));
-  gap:18px;
-}
+.skill-card h3 {font-size:15px;color:#f3e8ff;}
+
+/* TOOLS */
+.tools-grid {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;}
 .tool-card {
-  min-width:0;
-  text-align:center;
-  padding:24px 12px;
-  border-radius:18px;
+  min-width:0;text-align:center;padding:24px 12px;border-radius:18px;
   border:1px solid rgba(192,132,252,.25);
   background:linear-gradient(145deg,#251538,#10091b);
-  transition:border-color .25s,box-shadow .25s,transform .25s;
-  cursor:pointer;
+  transition:border-color .25s,box-shadow .25s,transform .25s;cursor:pointer;
 }
 .tool-logo {
-  width:70px;
-  height:70px;
-  margin:0 auto 13px;
-  border-radius:17px;
-  display:grid;
-  place-items:center;
-  background:rgba(168,85,247,.10);
+  width:70px;height:70px;margin:0 auto 13px;border-radius:17px;
+  display:grid;place-items:center;background:rgba(168,85,247,.10);
   border:1px solid rgba(192,132,252,.3);
   box-shadow:0 0 12px rgba(168,85,247,.15);
-  transition:filter .3s,transform .3s,box-shadow .3s;
-  overflow:hidden;
+  transition:filter .3s,transform .3s,box-shadow .3s;overflow:hidden;
 }
-.tool-logo img {
-  width:42px;
-  height:42px;
-  object-fit:contain;
-  display:block;
-}
-.tool-fallback {
-  display:none;
-  font-size:22px;
-  font-weight:900;
-  color:#f3e8ff;
-}
-.tool-card h3 {
-  font-size:14px;
-}
-.tool-card:hover .tool-logo,
-.tool-card.card-shine .tool-logo {
+.tool-logo img {width:42px;height:42px;object-fit:contain;display:block;}
+.tool-fallback {display:none;font-size:22px;font-weight:900;color:#f3e8ff;}
+.tool-card h3 {font-size:14px;}
+.tool-card:hover .tool-logo,.tool-card.card-shine .tool-logo {
   box-shadow:0 0 22px rgba(192,132,252,.5);
-  filter:drop-shadow(0 0 7px rgba(192,132,252,.5));
-  transform:scale(1.07);
+  filter:drop-shadow(0 0 7px rgba(192,132,252,.5));transform:scale(1.07);
 }
+
 /* INTERESTS */
-.interests-grid {
-  display:grid;
-  grid-template-columns:repeat(3,minmax(0,1fr));
-  gap:18px;
-}
+.interests-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;}
 .interest-card {
-  text-align:center;
-  padding:25px 18px;
-  border:1px solid rgba(192,132,252,.25);
-  border-radius:17px;
-  background:linear-gradient(145deg,#211332,#10091b);
-  cursor:pointer;
-  transition:border-color .3s,box-shadow .3s,transform .3s;
-  position:relative;
-  overflow:hidden;
+  text-align:center;padding:25px 18px;border:1px solid rgba(192,132,252,.25);
+  border-radius:17px;background:linear-gradient(145deg,#211332,#10091b);
+  cursor:pointer;transition:border-color .3s,box-shadow .3s,transform .3s;
+  position:relative;overflow:hidden;
 }
 .interest-icon {
-  width:58px;
-  height:58px;
-  display:grid;
-  place-items:center;
-  margin:0 auto 12px;
-  border-radius:16px;
-  background:rgba(168,85,247,.17);
-  border:1px solid rgba(192,132,252,.3);
-  color:#e9d5ff;
-  font-size:28px;
+  width:58px;height:58px;display:grid;place-items:center;margin:0 auto 12px;
+  border-radius:16px;background:rgba(168,85,247,.17);
+  border:1px solid rgba(192,132,252,.3);color:#e9d5ff;font-size:28px;
   box-shadow:0 0 12px rgba(168,85,247,.15);
 }
-.interest-card h3 {
-  font-size:15px;
-  color:#f3e8ff;
-}
-.interest-card p {
-  color:var(--muted);
-  font-size:13px;
-  margin-top:7px;
-}
+.interest-card h3 {font-size:15px;color:#f3e8ff;}
+.interest-card p {color:var(--muted);font-size:13px;margin-top:7px;}
+
 /* EDUCATION */
-.education-card {
-  max-width:650px;
-  margin:auto;
-  text-align:center;
-}
+.education-card {max-width:650px;margin:auto;text-align:center;}
 .education-icon {
-  width:60px;
-  height:60px;
-  margin:auto;
-  display:grid;
-  place-items:center;
-  border-radius:17px;
-  color:#e9d5ff;
-  background:rgba(168,85,247,.18);
-  font-size:28px;
+  width:60px;height:60px;margin:auto;display:grid;place-items:center;
+  border-radius:17px;color:#e9d5ff;background:rgba(168,85,247,.18);font-size:28px;
 }
-/* WORK ACCESS */
-.project-card {
-  cursor:pointer;
-  text-align:center;
-}
+
+/* WORK */
+.project-card {cursor:pointer;text-align:center;}
 .project-icon {
-  width:55px;
-  height:55px;
-  display:grid;
-  place-items:center;
-  margin:auto;
-  border-radius:15px;
-  background:rgba(168,85,247,.18);
-  color:#e9d5ff;
-  font-size:25px;
+  width:55px;height:55px;display:grid;place-items:center;margin:auto;
+  border-radius:15px;background:rgba(168,85,247,.18);color:#e9d5ff;font-size:25px;
 }
 .modal {
-  display:none;
-  position:fixed;
-  inset:0;
-  z-index:500;
-  padding:20px;
-  align-items:center;
-  justify-content:center;
-  background:rgba(0,0,0,.85);
+  display:none;position:fixed;inset:0;z-index:500;padding:20px;
+  align-items:center;justify-content:center;background:rgba(0,0,0,.85);
   backdrop-filter:blur(10px);
 }
-.modal.show {
-  display:flex;
-}
+.modal.show {display:flex;}
 .modal-content {
-  width:min(440px,100%);
-  padding:32px 24px;
-  text-align:center;
-  border:1px solid #a855f7;
-  border-radius:20px;
-  background:#130a20;
+  width:min(440px,100%);padding:32px 24px;text-align:center;
+  border:1px solid #a855f7;border-radius:20px;background:#130a20;
   box-shadow:0 0 35px rgba(168,85,247,.3);
 }
-.lock {
-  font-size:50px;
-  margin-bottom:10px;
-}
-.modal-content h2 {
-  color:#e9d5ff;
-  margin-bottom:12px;
-}
-.modal-content p {
-  color:var(--muted);
-  font-size:13px;
-}
+.lock {font-size:50px;margin-bottom:10px;}
+.modal-content h2 {color:#e9d5ff;margin-bottom:12px;}
+.modal-content p {color:var(--muted);font-size:13px;}
 .access-status {
-  padding:10px;
-  margin:18px 0;
-  border:1px solid rgba(248,113,113,.5);
-  color:#fca5a5;
-  border-radius:9px;
+  padding:10px;margin:18px 0;border:1px solid rgba(248,113,113,.5);
+  color:#fca5a5;border-radius:9px;
 }
+
 /* CONTACT */
 .contact-grid {
-  display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:16px;
-  max-width:750px;
-  margin:auto;
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:16px;max-width:750px;margin:auto;
 }
-.contact-card {
-  text-align:center;
-}
+.contact-card {text-align:center;}
 .contact-icon {
-  width:48px;
-  height:48px;
-  margin:auto;
-  display:grid;
-  place-items:center;
-  border-radius:14px;
-  background:rgba(168,85,247,.18);
-  color:#e9d5ff;
-  font-size:22px;
+  width:48px;height:48px;margin:auto;display:grid;place-items:center;
+  border-radius:14px;background:rgba(168,85,247,.18);color:#e9d5ff;font-size:22px;
 }
-.contact-card a {
-  color:#d8b4fe;
-  overflow-wrap:anywhere;
-}
-/* WHATSAPP ENQUIRY FORM - ALWAYS VISIBLE */
+.contact-card a {color:#d8b4fe;overflow-wrap:anywhere;}
+
+/* WHATSAPP FORM */
 .enquiry-form {
-  display:block;
-  max-width:480px;
-  margin:30px auto 0;
-  padding:25px;
-  border:1px solid var(--border);
-  border-radius:18px;
+  display:block;max-width:480px;margin:30px auto 0;padding:25px;
+  border:1px solid var(--border);border-radius:18px;
   background:linear-gradient(145deg,#211332,#10091b);
-  box-shadow:0 0 22px rgba(168,85,247,.15);
-  position:relative;
-  overflow:hidden;
+  box-shadow:0 0 22px rgba(168,85,247,.15);position:relative;overflow:hidden;
 }
-.enquiry-form h3 {
-  font-size:24px;
-  margin-bottom:8px;
-}
+.enquiry-form h3 {font-size:24px;margin-bottom:8px;}
 .enquiry-form input {
-  width:100%;
-  padding:13px;
-  margin:9px 0 15px;
-  border:1px solid var(--border);
-  border-radius:9px;
-  background:#090512;
-  color:white;
-  font-size:15px;
-  outline:none;
+  width:100%;padding:13px;margin:9px 0 15px;border:1px solid var(--border);
+  border-radius:9px;background:#090512;color:white;font-size:15px;outline:none;
 }
-.enquiry-form input:focus {
-  border-color:var(--violet);
-  box-shadow:0 0 12px rgba(168,85,247,.3);
-}
-.enquiry-form input::placeholder {
-  color:#8f819f;
-}
-.enquiry-form label {
-  color:#d8b4fe;
-  font-size:13px;
-}
-.enquiry-form button {
-  width:100%;
-  margin-top:8px;
-}
+.enquiry-form input:focus {border-color:var(--violet);box-shadow:0 0 12px rgba(168,85,247,.3);}
+.enquiry-form input::placeholder {color:#8f819f;}
+.enquiry-form label {color:#d8b4fe;font-size:13px;}
+.enquiry-form button {width:100%;margin-top:8px;}
+
 /* CLICK SPARKLES */
 .sparkle {
-  position:fixed;
-  width:7px;
-  height:7px;
-  border-radius:50%;
-  pointer-events:none;
-  z-index:99999;
-  background:#f5e9ff;
+  position:fixed;width:7px;height:7px;border-radius:50%;
+  pointer-events:none;z-index:99999;background:#f5e9ff;
   box-shadow:0 0 6px #fff,0 0 12px #c084fc,0 0 22px #a855f7;
   animation:sparkleFly .75s ease-out forwards;
 }
 @keyframes sparkleFly {
-  0% {
-    opacity:1;
-    transform:translate(0,0) scale(1);
-  }
-  100% {
-    opacity:0;
-    transform:translate(var(--x),var(--y)) scale(0);
-  }
+  0% {opacity:1;transform:translate(0,0) scale(1);}
+  100% {opacity:0;transform:translate(var(--x),var(--y)) scale(0);}
 }
+
+/* TECHNOLOGY STACK */
+.tech-stack-section {width:100%;padding:55px 0;overflow:hidden;position:relative;}
+.tech-stack-heading {text-align:center;margin-bottom:28px;}
+.tech-stack-heading h2 {font-size:clamp(22px,4vw,32px);font-weight:800;letter-spacing:3px;color:#fff;}
+.tech-stack-heading p {color:#aaa;font-size:13px;letter-spacing:1px;margin-top:8px;}
+.tech-marquee {
+  width:100%;overflow:hidden;position:relative;
+  -webkit-mask-image:linear-gradient(to right,transparent,#000 10%,#000 90%,transparent);
+  mask-image:linear-gradient(to right,transparent,#000 10%,#000 90%,transparent);
+}
+.tech-marquee-track {
+  display:flex;align-items:center;width:max-content;gap:20px;
+  animation:techFlow 32s linear infinite;
+}
+.tech-marquee:hover .tech-marquee-track {animation-play-state:paused;}
+.tech-card {
+  min-width:175px;height:82px;display:flex;align-items:center;justify-content:center;
+  gap:12px;padding:15px 22px;border:1px solid rgba(168,85,247,.25);
+  border-radius:16px;background:linear-gradient(135deg,rgba(30,20,50,.9),rgba(80,35,120,.2));
+  color:#f5eaff;font-size:15px;font-weight:650;white-space:nowrap;transition:all .35s ease;
+}
+.tech-card img {width:28px;height:28px;object-fit:contain;}
+.tech-card:hover {
+  transform:translateY(-6px);border-color:#c084fc;
+  box-shadow:0 0 12px rgba(168,85,247,.4),0 0 28px rgba(168,85,247,.2);
+  background:rgba(120,50,180,.25);
+}
+@keyframes techFlow {
+  from {transform:translateX(0);}
+  to {transform:translateX(-50%);}
+}
+
+/* CONTINUOUS SKILLS / TOOLS / INTERESTS */
+.portfolio-marquee {
+  width:100%;overflow:hidden;position:relative;
+  -webkit-mask-image:linear-gradient(to right,transparent,#000 7%,#000 93%,transparent);
+  mask-image:linear-gradient(to right,transparent,#000 7%,#000 93%,transparent);
+}
+.portfolio-marquee-track {
+  display:flex;width:max-content;align-items:stretch;will-change:transform;
+}
+.portfolio-marquee-group {
+  display:flex !important;flex:0 0 auto;width:max-content;
+  grid-template-columns:none !important;align-items:stretch;
+  gap:18px;padding-right:18px;
+}
+.portfolio-marquee-track.flow-left {animation:portfolioFlowLeft 36s linear infinite;}
+.portfolio-marquee-track.flow-right {animation:portfolioFlowRight 42s linear infinite;}
+.portfolio-marquee:hover .portfolio-marquee-track {animation-play-state:paused;}
+
+.skills-grid.portfolio-marquee-group .skill-card {flex:0 0 205px;}
+.tools-grid.portfolio-marquee-group .tool-card {flex:0 0 170px;}
+.interests-grid.portfolio-marquee-group .interest-card {flex:0 0 220px;}
+
+@keyframes portfolioFlowLeft {
+  from {transform:translateX(0);}
+  to {transform:translateX(-50%);}
+}
+@keyframes portfolioFlowRight {
+  from {transform:translateX(-50%);}
+  to {transform:translateX(0);}
+}
+
 /* FOOTER */
 footer {
-  padding:30px 15px;
-  text-align:center;
-  border-top:1px solid var(--border);
-  color:var(--muted);
-  font-size:13px;
+  padding:30px 15px;text-align:center;border-top:1px solid var(--border);
+  color:var(--muted);font-size:13px;
 }
 .back-top {
-  position:fixed;
-  right:18px;
-  bottom:18px;
-  z-index:80;
-  width:43px;
-  height:43px;
-  display:none;
-  border:1px solid var(--purple);
-  border-radius:50%;
-  color:white;
-  background:#211332;
-  cursor:pointer;
+  position:fixed;right:18px;bottom:18px;z-index:80;width:43px;height:43px;
+  display:none;border:1px solid var(--purple);border-radius:50%;
+  color:white;background:#211332;cursor:pointer;
 }
-.back-top.visible {
-  display:block;
-}
+.back-top.visible {display:block;}
+
 /* MOBILE */
 @media(max-width:800px) {
-  .hero-content {
-    grid-template-columns:1fr;
-    text-align:center;
-    gap:35px;
-  }
-  .profile-frame {
-    width:220px;
-    grid-row:1;
-  }
-  .hero p {
-    margin-left:auto;
-    margin-right:auto;
-  }
-  .hero-buttons {
-    justify-content:center;
-  }
-  .card-grid,
-  .skills-grid,
-  .interests-grid {
-    grid-template-columns:repeat(2,minmax(0,1fr));
-  }
-  .tools-grid {
-    grid-template-columns:repeat(3,minmax(0,1fr));
-  }
-  .menu-btn {
-    display:block;
-  }
-  .nav {
-    flex-wrap:wrap;
-    padding:12px 0;
-  }
+  .hero-content {grid-template-columns:1fr;text-align:center;gap:35px;}
+  .profile-frame {width:220px;grid-row:1;}
+  .hero p {margin-left:auto;margin-right:auto;}
+  .hero-buttons {justify-content:center;}
+  .card-grid {grid-template-columns:repeat(2,minmax(0,1fr));}
+  .menu-btn {display:block;}
+  .nav {flex-wrap:wrap;padding:12px 0;}
   .nav-links {
-    display:none;
-    width:100%;
-    flex-direction:column;
-    align-items:flex-start;
-    gap:12px;
-    padding:12px 0;
+    display:none;width:100%;flex-direction:column;align-items:flex-start;
+    gap:12px;padding:12px 0;
   }
-  .nav-links.open {
-    display:flex;
-  }
-  section {
-    padding:60px 0;
-  }
+  .nav-links.open {display:flex;}
+  section {padding:60px 0;}
+}
+@media(max-width:600px) {
+  .tech-stack-section {padding:35px 0;}
+  .tech-card {min-width:145px;height:68px;font-size:13px;gap:9px;padding:12px 16px;}
+  .tech-card img {width:23px;height:23px;}
+  .tech-marquee-track {gap:13px;}
+  .portfolio-marquee-group {gap:12px;padding-right:12px;}
+  .skills-grid.portfolio-marquee-group .skill-card {flex-basis:165px;}
+  .tools-grid.portfolio-marquee-group .tool-card {flex-basis:145px;}
+  .interests-grid.portfolio-marquee-group .interest-card {flex-basis:185px;}
 }
 @media(max-width:430px) {
-  .tools-grid {
-    grid-template-columns:repeat(2,minmax(0,1fr));
-    gap:12px;
-  }
-  .skills-grid,
-  .interests-grid {
-    gap:12px;
-  }
-  .skill-card,
-  .interest-card {
-    padding:19px 10px;
-  }
-  .tool-card {
-    padding:20px 8px;
-  }
-  .about-box {
-    padding:22px;
-  }
-  .contact-grid {
-    grid-template-columns:1fr;
-  }
+  .skills-grid.portfolio-marquee-group .skill-card {padding:19px 10px;}
+  .interests-grid.portfolio-marquee-group .interest-card {padding:19px 10px;}
+  .tools-grid.portfolio-marquee-group .tool-card {padding:20px 8px;}
+  .about-box {padding:22px;}
+  .contact-grid {grid-template-columns:1fr;}
 }
 @media(prefers-reduced-motion:reduce) {
-  *,*::before,*::after {
-    animation:none !important;
-    transition:none !important;
-    scroll-behavior:auto !important;
-  }
+  *,*::before,*::after {animation:none !important;transition:none !important;scroll-behavior:auto !important;}
+  .tech-marquee-track,.portfolio-marquee-track {animation:none !important;}
 }
-/* =====================================
-   PROFESSIONAL TECH STACK ANIMATION
-   ===================================== */
-
-.tech-stack-section {
-  width: 100%;
-  padding: 55px 0;
-  overflow: hidden;
-  position: relative;
-}
-
-.tech-stack-heading {
-  text-align: center;
-  margin-bottom: 28px;
-}
-
-.tech-stack-heading h2 {
-  font-size: clamp(22px, 4vw, 32px);
-  font-weight: 800;
-  letter-spacing: 3px;
-  color: #ffffff;
-}
-
-.tech-stack-heading p {
-  color: #aaa;
-  font-size: 13px;
-  letter-spacing: 1px;
-  margin-top: 8px;
-}
-
-.tech-marquee {
-  width: 100%;
-  overflow: hidden;
-  position: relative;
-
-  -webkit-mask-image: linear-gradient(
-    to right,
-    transparent,
-    #000 10%,
-    #000 90%,
-    transparent
-  );
-
-  mask-image: linear-gradient(
-    to right,
-    transparent,
-    #000 10%,
-    #000 90%,
-    transparent
-  );
-}
-
-.tech-marquee-track {
-  display: flex;
-  align-items: center;
-  width: max-content;
-  gap: 20px;
-  animation: techFlow 32s linear infinite;
-}
-
-.tech-marquee:hover .tech-marquee-track {
-  animation-play-state: paused;
-}
-
-.tech-card {
-  min-width: 175px;
-  height: 82px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-  padding: 15px 22px;
-
-  border: 1px solid rgba(168, 85, 247, .25);
-  border-radius: 16px;
-
-  background: linear-gradient(
-    135deg,
-    rgba(30, 20, 50, .9),
-    rgba(80, 35, 120, .2)
-  );
-
-  color: #f5eaff;
-  font-size: 15px;
-  font-weight: 650;
-  white-space: nowrap;
-
-  transition: all .35s ease;
-}
-
-.tech-card img {
-  width: 28px;
-  height: 28px;
-  object-fit: contain;
-}
-
-.tech-card:hover {
-  transform: translateY(-6px);
-  border-color: #c084fc;
-
-  box-shadow:
-    0 0 12px rgba(168, 85, 247, .4),
-    0 0 28px rgba(168, 85, 247, .2);
-
-  background: rgba(120, 50, 180, .25);
-}
-
-@keyframes techFlow {
-  from {
-    transform: translateX(0);
-  }
-
-  to {
-    transform: translateX(-50%);
-  }
-}
-
-/* MOBILE RESPONSIVE */
-
-@media (max-width: 600px) {
-  .tech-stack-section {
-    padding: 35px 0;
-  }
-
-  .tech-card {
-    min-width: 145px;
-    height: 68px;
-    font-size: 13px;
-    gap: 9px;
-    padding: 12px 16px;
-  }
-
-  .tech-card img {
-    width: 23px;
-    height: 23px;
-  }
-
-  .tech-marquee-track {
-    gap: 13px;
-  }
-}
-
-/* ACCESSIBILITY */
-
-@media (prefers-reduced-motion: reduce) {
-  .tech-marquee-track {
-    animation: none;
-  }
-}
-
 </style>
 </head>
+
 <body>
 <header>
   <div class="container nav">
@@ -977,6 +469,7 @@ footer {
     </nav>
   </div>
 </header>
+
 <main>
 <!-- HERO -->
 <section class="hero" id="home">
@@ -995,45 +488,35 @@ footer {
         <a href="#contact" class="btn">Contact Me</a>
       </div>
     </div>
-    <button class="profile-frame" type="button"
-            onclick="openPhoto()" aria-label="Zoom profile photo">
-      <img src="profile.jpeg"
-           alt="Arrem Giriteja, Visual Designer"
-           class="profile-photo"
-           onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+    <button class="profile-frame" type="button" onclick="openPhoto()" aria-label="Zoom profile photo">
+      <img src="profile.jpeg" alt="Arrem Giriteja, Visual Designer" class="profile-photo"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
       <div class="profile-placeholder" style="display:none;">AG</div>
     </button>
   </div>
 </section>
+
 <!-- PHOTO MODAL -->
 <div class="photo-modal" id="photoModal" onclick="closePhotoOutside(event)">
   <button class="photo-close" onclick="closePhoto()" aria-label="Close photo">×</button>
   <img src="profile.jpeg" alt="Arrem Giriteja enlarged profile photo">
 </div>
+
 <!-- ABOUT -->
 <section id="about">
   <div class="container">
     <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
     <p class="section-subtitle">Professional Biography of Arrem Giriteja</p>
     <div class="about-box">
-      <p>
-        I am Arrem Giriteja, a Visual Designer at IBM based in Hyderabad,
-        Telangana, India. My professional experience includes graphic design,
-        web design and digital creative work.
-      </p>
-      <p>
-        My professional journey includes Outline Media Pvt. Ltd.,
-        Hyderabad GCC S, HighRadius and IBM.
-      </p>
-      <p>
-        I enjoy exploring creative ideas, visual communication,
-        digital experiences and modern design technologies.
-      </p>
+      <p>I am Arrem Giriteja, a Visual Designer at IBM based in Hyderabad, Telangana, India. My professional experience includes graphic design, web design and digital creative work.</p>
+      <p>My professional journey includes Outline Media Pvt. Ltd., Hyderabad GCC S, HighRadius and IBM.</p>
+      <p>I enjoy exploring creative ideas, visual communication, digital experiences and modern design technologies.</p>
       <p><strong class="gradient-text">Current Role:</strong> Visual Designer at IBM</p>
       <p><strong class="gradient-text">Location:</strong> Hyderabad & Warangal, Telangana, India</p>
     </div>
   </div>
 </section>
+
 <!-- CAREER -->
 <section id="career">
   <div class="container">
@@ -1042,309 +525,112 @@ footer {
     <div class="timeline">
       <div class="timeline-item">
         <div class="year">2025 – Present</div>
-        <h3>IBM</h3>
-        <p>Visual Designer</p>
+        <h3>IBM</h3><p>Visual Designer</p>
       </div>
       <div class="timeline-item">
         <div class="year">2023 – 2025</div>
-        <h3>HighRadius</h3>
-        <p>Web Designer</p>
+        <h3>HighRadius</h3><p>Web Designer</p>
       </div>
       <div class="timeline-item">
         <div class="year">2021</div>
-        <h3>Hyderabad GCC S</h3>
-        <p>Graphic Designer | Work From Home | US-based company</p>
+        <h3>Hyderabad GCC S</h3><p>Graphic Designer | Work From Home | US-based company</p>
       </div>
       <div class="timeline-item">
         <div class="year">2017 – 2019</div>
-        <h3>Outline Media Pvt. Ltd.</h3>
-        <p>Graphic Designer</p>
+        <h3>Outline Media Pvt. Ltd.</h3><p>Graphic Designer</p>
       </div>
     </div>
   </div>
 </section>
+
 <!-- SKILLS -->
 <section id="skills">
   <div class="container">
     <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
     <p class="section-subtitle">Creative and Professional Capabilities</p>
     <div class="skills-grid">
-      <div class="skill-card shine-card">
-        <div class="skill-icon">✎</div>
-        <h3>Graphic Design</h3>
-      </div>
-      <div class="skill-card shine-card">
-        <div class="skill-icon">◉</div>
-        <h3>Visual Communication</h3>
-      </div>
-      <div class="skill-card shine-card">
-        <div class="skill-icon">▤</div>
-        <h3>Social Media Design</h3>
-      </div>
-      <div class="skill-card shine-card">
-        <div class="skill-icon">⌘</div>
-        <h3>Web Design</h3>
-      </div>
-      <div class="skill-card shine-card">
-        <div class="skill-icon">▦</div>
-        <h3>UI Design</h3>
-      </div>
-      <div class="skill-card shine-card">
-        <div class="skill-icon">Aa</div>
-        <h3>Typography & Layout</h3>
-      </div>
-      <div class="skill-card shine-card">
-        <div class="skill-icon">◇</div>
-        <h3>Branding</h3>
-      </div>
-      <div class="skill-card shine-card">
-        <div class="skill-icon">▶</div>
-        <h3>Motion Graphics</h3>
-      </div>
-      <div class="skill-card shine-card">
-        <div class="skill-icon">✧</div>
-        <h3>Creative Concepts</h3>
-      </div>
+      <div class="skill-card shine-card"><div class="skill-icon">✎</div><h3>Graphic Design</h3></div>
+      <div class="skill-card shine-card"><div class="skill-icon">◉</div><h3>Visual Communication</h3></div>
+      <div class="skill-card shine-card"><div class="skill-icon">▤</div><h3>Social Media Design</h3></div>
+      <div class="skill-card shine-card"><div class="skill-icon">⌘</div><h3>Web Design</h3></div>
+      <div class="skill-card shine-card"><div class="skill-icon">▦</div><h3>UI Design</h3></div>
+      <div class="skill-card shine-card"><div class="skill-icon">Aa</div><h3>Typography & Layout</h3></div>
+      <div class="skill-card shine-card"><div class="skill-icon">◇</div><h3>Branding</h3></div>
+      <div class="skill-card shine-card"><div class="skill-icon">▶</div><h3>Motion Graphics</h3></div>
+      <div class="skill-card shine-card"><div class="skill-icon">✧</div><h3>Creative Concepts</h3></div>
     </div>
   </div>
 </section>
-  
-<!-- ===== TECHNOLOGY STACK ===== -->
 
+<!-- TECHNOLOGIES -->
 <section class="tech-stack-section" id="technologies">
-
   <div class="container">
-
     <div class="tech-stack-heading">
       <h2>TECHNOLOGIES</h2>
       <p>TOOLS • FRAMEWORKS • DEVELOPMENT</p>
     </div>
-
     <div class="tech-marquee">
       <div class="tech-marquee-track">
+        <div class="tech-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" loading="lazy">Tailwind CSS</div>
+        <div class="tech-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" loading="lazy">HTML5</div>
+        <div class="tech-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" loading="lazy">CSS3</div>
+        <div class="tech-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" loading="lazy">JavaScript</div>
+        <div class="tech-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" loading="lazy">React</div>
+        <div class="tech-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" loading="lazy">Bootstrap</div>
+        <div class="tech-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" loading="lazy">GitHub</div>
+        <div class="tech-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma" loading="lazy">Figma</div>
 
-        <div class="tech-card">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" loading="lazy">
-          Tailwind CSS
-        </div>
-
-        <div class="tech-card">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" loading="lazy">
-          HTML5
-        </div>
-
-        <div class="tech-card">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" loading="lazy">
-          CSS3
-        </div>
-
-        <div class="tech-card">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" loading="lazy">
-          JavaScript
-        </div>
-
-        <div class="tech-card">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" loading="lazy">
-          React
-        </div>
-
-        <div class="tech-card">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" loading="lazy">
-          Bootstrap
-        </div>
-
-        <div class="tech-card">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" loading="lazy">
-          GitHub
-        </div>
-
-        <div class="tech-card">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma" loading="lazy">
-          Figma
-        </div>
-
-        <!-- DUPLICATE FOR INFINITE ANIMATION -->
-
-        <div class="tech-card" aria-hidden="true">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" alt="">
-          Tailwind CSS
-        </div>
-
-        <div class="tech-card" aria-hidden="true">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="">
-          HTML5
-        </div>
-
-        <div class="tech-card" aria-hidden="true">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="">
-          CSS3
-        </div>
-
-        <div class="tech-card" aria-hidden="true">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="">
-          JavaScript
-        </div>
-
-        <div class="tech-card" aria-hidden="true">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="">
-          React
-        </div>
-
-        <div class="tech-card" aria-hidden="true">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" alt="">
-          Bootstrap
-        </div>
-
-        <div class="tech-card" aria-hidden="true">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="">
-          GitHub
-        </div>
-
-        <div class="tech-card" aria-hidden="true">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="">
-          Figma
-        </div>
-
+        <div class="tech-card" aria-hidden="true"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" alt="">Tailwind CSS</div>
+        <div class="tech-card" aria-hidden="true"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="">HTML5</div>
+        <div class="tech-card" aria-hidden="true"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="">CSS3</div>
+        <div class="tech-card" aria-hidden="true"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="">JavaScript</div>
+        <div class="tech-card" aria-hidden="true"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="">React</div>
+        <div class="tech-card" aria-hidden="true"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" alt="">Bootstrap</div>
+        <div class="tech-card" aria-hidden="true"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="">GitHub</div>
+        <div class="tech-card" aria-hidden="true"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="">Figma</div>
       </div>
     </div>
-
   </div>
 </section>
 
-<!-- ===== END TECHNOLOGY STACK ===== -->
-
-<!-- TOOLS -->
+<!-- DESIGN TOOLKIT -->
 <section id="tools">
   <div class="container">
     <h2 class="section-title">Design <span class="gradient-text">Toolkit</span></h2>
     <p class="section-subtitle">Software and Creative Tools</p>
     <div class="tools-grid">
-      <div class="tool-card shine-card">
-        <div class="tool-logo">
-          <img src="https://cdn.simpleicons.org/adobephotoshop/31A8FF" alt="Adobe Photoshop logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-          <span class="tool-fallback">Ps</span>
-        </div>
-        <h3>Photoshop</h3>
-      </div>
-      <div class="tool-card shine-card">
-        <div class="tool-logo">
-          <img src="https://cdn.simpleicons.org/adobeillustrator/FF9A00" alt="Adobe Illustrator logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-          <span class="tool-fallback">Ai</span>
-        </div>
-        <h3>Illustrator</h3>
-      </div>
-      <div class="tool-card shine-card">
-        <div class="tool-logo">
-          <img src="https://cdn.simpleicons.org/adobeindesign/FF3366" alt="Adobe InDesign logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-          <span class="tool-fallback">Id</span>
-        </div>
-        <h3>InDesign</h3>
-      </div>
-      <div class="tool-card shine-card">
-        <div class="tool-logo">
-          <img src="https://cdn.simpleicons.org/figma/F24E1E" alt="Figma logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-          <span class="tool-fallback">Fi</span>
-        </div>
-        <h3>Figma</h3>
-      </div>
-      <div class="tool-card shine-card">
-        <div class="tool-logo">
-          <img src="https://cdn.simpleicons.org/adobepremierepro/9999FF" alt="Adobe Premiere Pro logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-          <span class="tool-fallback">Pr</span>
-        </div>
-        <h3>Premiere Pro</h3>
-      </div>
-      <div class="tool-card shine-card">
-        <div class="tool-logo">
-          <img src="https://cdn.simpleicons.org/adobeaftereffects/9999FF" alt="Adobe After Effects logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-          <span class="tool-fallback">Ae</span>
-        </div>
-        <h3>After Effects</h3>
-      </div>
-      <div class="tool-card shine-card">
-        <div class="tool-logo">
-          <img src="https://cdn.simpleicons.org/canva/00C4CC" alt="Canva logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-          <span class="tool-fallback">Ca</span>
-        </div>
-        <h3>Canva</h3>
-      </div>
-      <div class="tool-card shine-card">
-        <div class="tool-logo">
-          <img src="https://cdn.simpleicons.org/adobelightroom/31A8FF" alt="Adobe Lightroom logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-          <span class="tool-fallback">Lr</span>
-        </div>
-        <h3>Lightroom</h3>
-      </div>
-      <div class="tool-card shine-card">
-        <div class="tool-logo">
-          <img src="https://cdn.simpleicons.org/adobexd/FF61F6" alt="Adobe XD logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-          <span class="tool-fallback">Xd</span>
-        </div>
-        <h3>Adobe XD</h3>
-      </div>
-      <div class="tool-card shine-card">
-        <div class="tool-logo">
-          <img src="https://cdn.simpleicons.org/coreldraw/00AEEF" alt="CorelDRAW logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-          <span class="tool-fallback">C</span>
-        </div>
-        <h3>CorelDRAW</h3>
-      </div>
-      <div class="tool-card shine-card">
-        <div class="tool-logo">
-          <img src="https://cdn.simpleicons.org/blender/EA7600" alt="Blender logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-          <span class="tool-fallback">B</span>
-        </div>
-        <h3>Blender</h3>
-      </div>
-      <div class="tool-card shine-card">
-        <div class="tool-logo">
-          <img src="https://cdn.simpleicons.org/sketch/F7B500" alt="Sketch logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-          <span class="tool-fallback">S</span>
-        </div>
-        <h3>Sketch</h3>
-      </div>
+      <div class="tool-card shine-card"><div class="tool-logo"><img src="https://cdn.simpleicons.org/adobephotoshop/31A8FF" alt="Adobe Photoshop logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="tool-fallback">Ps</span></div><h3>Photoshop</h3></div>
+      <div class="tool-card shine-card"><div class="tool-logo"><img src="https://cdn.simpleicons.org/adobeillustrator/FF9A00" alt="Adobe Illustrator logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="tool-fallback">Ai</span></div><h3>Illustrator</h3></div>
+      <div class="tool-card shine-card"><div class="tool-logo"><img src="https://cdn.simpleicons.org/adobeindesign/FF3366" alt="Adobe InDesign logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="tool-fallback">Id</span></div><h3>InDesign</h3></div>
+      <div class="tool-card shine-card"><div class="tool-logo"><img src="https://cdn.simpleicons.org/figma/F24E1E" alt="Figma logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="tool-fallback">Fi</span></div><h3>Figma</h3></div>
+      <div class="tool-card shine-card"><div class="tool-logo"><img src="https://cdn.simpleicons.org/adobepremierepro/9999FF" alt="Adobe Premiere Pro logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="tool-fallback">Pr</span></div><h3>Premiere Pro</h3></div>
+      <div class="tool-card shine-card"><div class="tool-logo"><img src="https://cdn.simpleicons.org/adobeaftereffects/9999FF" alt="Adobe After Effects logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="tool-fallback">Ae</span></div><h3>After Effects</h3></div>
+      <div class="tool-card shine-card"><div class="tool-logo"><img src="https://cdn.simpleicons.org/canva/00C4CC" alt="Canva logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="tool-fallback">Ca</span></div><h3>Canva</h3></div>
+      <div class="tool-card shine-card"><div class="tool-logo"><img src="https://cdn.simpleicons.org/adobelightroom/31A8FF" alt="Adobe Lightroom logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="tool-fallback">Lr</span></div><h3>Lightroom</h3></div>
+      <div class="tool-card shine-card"><div class="tool-logo"><img src="https://cdn.simpleicons.org/adobexd/FF61F6" alt="Adobe XD logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="tool-fallback">Xd</span></div><h3>Adobe XD</h3></div>
+      <div class="tool-card shine-card"><div class="tool-logo"><img src="https://cdn.simpleicons.org/coreldraw/00AEEF" alt="CorelDRAW logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="tool-fallback">C</span></div><h3>CorelDRAW</h3></div>
+      <div class="tool-card shine-card"><div class="tool-logo"><img src="https://cdn.simpleicons.org/blender/EA7600" alt="Blender logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="tool-fallback">B</span></div><h3>Blender</h3></div>
+      <div class="tool-card shine-card"><div class="tool-logo"><img src="https://cdn.simpleicons.org/sketch/F7B500" alt="Sketch logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="tool-fallback">S</span></div><h3>Sketch</h3></div>
     </div>
   </div>
 </section>
-<!-- INTERESTS -->
+
+<!-- CREATIVE INTERESTS -->
 <section id="interests">
   <div class="container">
     <h2 class="section-title">Creative <span class="gradient-text">Interests</span></h2>
     <p class="section-subtitle">Creative Topics and Areas of Exploration</p>
     <div class="interests-grid">
-      <div class="interest-card shine-card">
-        <div class="interest-icon">✦</div>
-        <h3>Creative Exploration</h3>
-        <p>Exploring fresh visual ideas and creative concepts.</p>
-      </div>
-      <div class="interest-card shine-card">
-        <div class="interest-icon">◈</div>
-        <h3>Digital Experiences</h3>
-        <p>Discovering modern digital and web experiences.</p>
-      </div>
-      <div class="interest-card shine-card">
-        <div class="interest-icon">▤</div>
-        <h3>Visual Trends</h3>
-        <p>Exploring new styles and visual design trends.</p>
-      </div>
-      <div class="interest-card shine-card">
-        <div class="interest-icon">⌘</div>
-        <h3>Design Technology</h3>
-        <p>Learning about creative tools and technology.</p>
-      </div>
-      <div class="interest-card shine-card">
-        <div class="interest-icon">▶</div>
-        <h3>Motion & Animation</h3>
-        <p>Exploring motion graphics and animation ideas.</p>
-      </div>
-      <div class="interest-card shine-card">
-        <div class="interest-icon">Aa</div>
-        <h3>Typography</h3>
-        <p>Exploring typography, layouts and visual balance.</p>
-      </div>
+      <div class="interest-card shine-card"><div class="interest-icon">✦</div><h3>Creative Exploration</h3><p>Exploring fresh visual ideas and creative concepts.</p></div>
+      <div class="interest-card shine-card"><div class="interest-icon">◈</div><h3>Digital Experiences</h3><p>Discovering modern digital and web experiences.</p></div>
+      <div class="interest-card shine-card"><div class="interest-icon">▤</div><h3>Visual Trends</h3><p>Exploring new styles and visual design trends.</p></div>
+      <div class="interest-card shine-card"><div class="interest-icon">⌘</div><h3>Design Technology</h3><p>Learning about creative tools and technology.</p></div>
+      <div class="interest-card shine-card"><div class="interest-icon">▶</div><h3>Motion & Animation</h3><p>Exploring motion graphics and animation ideas.</p></div>
+      <div class="interest-card shine-card"><div class="interest-icon">Aa</div><h3>Typography</h3><p>Exploring typography, layouts and visual balance.</p></div>
     </div>
   </div>
 </section>
+
 <!-- EDUCATION -->
 <section id="education">
   <div class="container">
@@ -1357,33 +643,21 @@ footer {
     </div>
   </div>
 </section>
+
 <!-- WORK -->
 <section id="work">
   <div class="container">
     <h2 class="section-title">Selected <span class="gradient-text">Work</span></h2>
     <p class="section-subtitle">Professional Work Access Information</p>
     <div class="card-grid">
-      <div class="glass-card project-card shine-card" onclick="openAccess()">
-        <div class="project-icon">▣</div>
-        <h3>Professional Projects</h3>
-        <p>Click to view access information</p>
-      </div>
-      <div class="glass-card project-card shine-card" onclick="openAccess()">
-        <div class="project-icon">◈</div>
-        <h3>Design Portfolio</h3>
-        <p>Click to view access information</p>
-      </div>
-      <div class="glass-card project-card shine-card" onclick="openAccess()">
-        <div class="project-icon">⌘</div>
-        <h3>Company Work</h3>
-        <p>Click to view access information</p>
-      </div>
+      <div class="glass-card project-card shine-card" onclick="openAccess()"><div class="project-icon">▣</div><h3>Professional Projects</h3><p>Click to view access information</p></div>
+      <div class="glass-card project-card shine-card" onclick="openAccess()"><div class="project-icon">◈</div><h3>Design Portfolio</h3><p>Click to view access information</p></div>
+      <div class="glass-card project-card shine-card" onclick="openAccess()"><div class="project-icon">⌘</div><h3>Company Work</h3><p>Click to view access information</p></div>
     </div>
-    <p style="text-align:center;color:var(--muted);font-size:12px;margin-top:20px;">
-      Selected professional work is not displayed publicly here.
-    </p>
+    <p style="text-align:center;color:var(--muted);font-size:12px;margin-top:20px;">Selected professional work is not displayed publicly here.</p>
   </div>
 </section>
+
 <!-- ACCESS MODAL -->
 <div class="modal" id="accessModal" onclick="closeAccessOutside(event)">
   <div class="modal-content">
@@ -1396,74 +670,43 @@ footer {
     <button class="btn" onclick="closeAccess()">UNDERSTOOD</button>
   </div>
 </div>
+
 <!-- CONTACT -->
 <section id="contact">
   <div class="container">
     <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
     <p class="section-subtitle">Contact Arrem Giriteja</p>
     <div class="contact-grid">
-      <!-- EMAIL -->
       <div class="glass-card contact-card shine-card">
-        <div class="contact-icon">✉</div>
-        <h3>Email</h3>
+        <div class="contact-icon">✉</div><h3>Email</h3>
         <a href="mailto:webworks511@gmail.com">webworks511@gmail.com</a>
       </div>
-      <!-- WHATSAPP -->
       <div class="glass-card contact-card shine-card">
-        <div class="contact-icon">☏</div>
-        <h3>WhatsApp Enquiry</h3>
-        <p style="color:var(--muted);margin:8px 0 15px;">
-          Interested in working together?
-        </p>
-        <button class="btn" onclick="showEnquiry()">
-          SEND ENQUIRY
-        </button>
+        <div class="contact-icon">☏</div><h3>WhatsApp Enquiry</h3>
+        <p style="color:var(--muted);margin:8px 0 15px;">Interested in working together?</p>
+        <button class="btn" onclick="showEnquiry()">SEND ENQUIRY</button>
       </div>
-      <!-- LINKEDIN -->
       <div class="glass-card contact-card shine-card">
-        <div class="contact-icon">in</div>
-        <h3>LinkedIn</h3>
-        <a href="https://in.linkedin.com/in/giriteja-arrem-5113571aa"
-           target="_blank" rel="noopener noreferrer">View LinkedIn Profile</a>
+        <div class="contact-icon">in</div><h3>LinkedIn</h3>
+        <a href="https://in.linkedin.com/in/giriteja-arrem-5113571aa" target="_blank" rel="noopener noreferrer">View LinkedIn Profile</a>
       </div>
-      <!-- INSTAGRAM -->
       <div class="glass-card contact-card shine-card">
-        <div class="contact-icon">◎</div>
-        <h3>Instagram</h3>
-        <a href="https://www.instagram.com/madrox_tejaa/"
-           target="_blank" rel="noopener noreferrer">View Instagram Profile</a>
+        <div class="contact-icon">◎</div><h3>Instagram</h3>
+        <a href="https://www.instagram.com/madrox_tejaa/" target="_blank" rel="noopener noreferrer">View Instagram Profile</a>
       </div>
     </div>
-    <!-- VISIBLE WHATSAPP ENQUIRY FORM -->
+
     <div class="enquiry-form" id="enquiryForm">
       <h3 class="gradient-text">Work Enquiry</h3>
       <p style="color:var(--muted);font-size:13px;margin-bottom:20px;">
-        Have a project or collaboration in mind?
-        Fill in your details to contact me directly on WhatsApp.
+        Have a project or collaboration in mind? Fill in your details to contact me directly on WhatsApp.
       </p>
       <form onsubmit="sendEnquiry(event)">
         <label for="visitorName">Your Name</label>
-        <input
-          id="visitorName"
-          type="text"
-          placeholder="Enter your name"
-          maxlength="80"
-          autocomplete="name"
-          required
-        >
+        <input id="visitorName" type="text" placeholder="Enter your name" maxlength="80" autocomplete="name" required>
         <label for="visitorPhone">Your Mobile Number</label>
-        <input
-          id="visitorPhone"
-          type="tel"
-          placeholder="Enter your mobile number"
-          maxlength="20"
-          autocomplete="tel"
-          pattern="[0-9+() -]{7,20}"
-          required
-        >
-        <button class="btn" type="submit">
-          SEND ENQUIRY ON WHATSAPP
-        </button>
+        <input id="visitorPhone" type="tel" placeholder="Enter your mobile number" maxlength="20" autocomplete="tel" pattern="[0-9+() -]{7,20}" required>
+        <button class="btn" type="submit">SEND ENQUIRY ON WHATSAPP</button>
       </form>
       <p style="color:var(--muted);font-size:12px;margin-top:14px;text-align:center;">
         Your enquiry will open in WhatsApp for you to send.
@@ -1472,14 +715,14 @@ footer {
   </div>
 </section>
 </main>
-<!-- FOOTER -->
+
 <footer>
   <p>© <span id="year"></span> Arrem Giriteja. All Rights Reserved.</p>
   <p>Designed with creativity & passion.</p>
 </footer>
-<button class="back-top" id="backTop"
-        onclick="window.scrollTo({top:0,behavior:'smooth'})"
-        aria-label="Back to top">↑</button>
+
+<button class="back-top" id="backTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">↑</button>
+
 <script>
 /* MOBILE MENU */
 function toggleMenu() {
@@ -1490,6 +733,7 @@ document.querySelectorAll(".nav-links a").forEach(link => {
     document.getElementById("navLinks").classList.remove("open");
   });
 });
+
 /* PHOTO ZOOM */
 function openPhoto() {
   document.getElementById("photoModal").classList.add("show");
@@ -1500,10 +744,9 @@ function closePhoto() {
   document.body.style.overflow="";
 }
 function closePhotoOutside(event) {
-  if(event.target.id==="photoModal") {
-    closePhoto();
-  }
+  if(event.target.id==="photoModal") closePhoto();
 }
+
 /* ACCESS MODAL */
 function openAccess() {
   document.getElementById("accessModal").classList.add("show");
@@ -1514,10 +757,9 @@ function closeAccess() {
   document.body.style.overflow="";
 }
 function closeAccessOutside(event) {
-  if(event.target.id==="accessModal") {
-    closeAccess();
-  }
+  if(event.target.id==="accessModal") closeAccess();
 }
+
 /* ESCAPE KEY */
 document.addEventListener("keydown",event => {
   if(event.key==="Escape") {
@@ -1525,10 +767,10 @@ document.addEventListener("keydown",event => {
     closePhoto();
   }
 });
+
 /* WHATSAPP ENQUIRY */
 function showEnquiry() {
-  const form=document.getElementById("enquiryForm");
-  form.scrollIntoView({
+  document.getElementById("enquiryForm").scrollIntoView({
     behavior:"smooth",
     block:"center"
   });
@@ -1537,56 +779,100 @@ function sendEnquiry(event) {
   event.preventDefault();
   const name=document.getElementById("visitorName").value.trim();
   const phone=document.getElementById("visitorPhone").value.trim();
-  if(!name || !phone) {
-    return;
-  }
+
+  if(!name || !phone) return;
+
   const message =
     "Hi, I am interested in working with you.\n\n" +
     "My Name: " + name + "\n" +
     "My Contact Number: " + phone + "\n\n" +
     "I would like to discuss a project or collaboration.";
+
   const whatsappURL =
-    "https://wa.me/919502180670?text=" +
-    encodeURIComponent(message);
+    "https://wa.me/919502180670?text=" + encodeURIComponent(message);
+
   window.open(whatsappURL,"_blank");
 }
+
 /* CLICK SPARKLES */
 document.addEventListener("click",function(event) {
-  if(window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-    return;
-  }
+  if(window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
   const colors=["#ffffff","#e9d5ff","#c084fc","#d946ef"];
+
   for(let i=0;i<9;i++) {
     const sparkle=document.createElement("span");
     sparkle.className="sparkle";
     const angle=(Math.PI*2*i)/9;
     const distance=25+Math.random()*45;
+
     sparkle.style.left=event.clientX+"px";
     sparkle.style.top=event.clientY+"px";
     sparkle.style.setProperty("--x",Math.cos(angle)*distance+"px");
     sparkle.style.setProperty("--y",Math.sin(angle)*distance+"px");
     sparkle.style.background=colors[i%colors.length];
+
     document.body.appendChild(sparkle);
     setTimeout(() => sparkle.remove(),800);
   }
 });
+
+/* CONTINUOUS PORTFOLIO MARQUEES */
+function createPortfolioMarquee(selector,direction) {
+  const grid=document.querySelector(selector);
+  if(!grid) return;
+
+  const marquee=document.createElement("div");
+  marquee.className="portfolio-marquee";
+
+  const track=document.createElement("div");
+  track.className="portfolio-marquee-track " + direction;
+
+  // Keep the original cards and their click effects
+  grid.classList.add("portfolio-marquee-group");
+
+  // Duplicate the original cards for a continuous loop
+  const duplicate=grid.cloneNode(true);
+  duplicate.classList.add("portfolio-marquee-group");
+  duplicate.setAttribute("aria-hidden","true");
+
+  // Avoid duplicate cards being keyboard-focused
+  duplicate.querySelectorAll("a,button,[tabindex]").forEach(element => {
+    element.setAttribute("tabindex","-1");
+  });
+
+  grid.parentNode.insertBefore(marquee,grid);
+  marquee.appendChild(track);
+  track.appendChild(grid);
+  track.appendChild(duplicate);
+}
+
+// Skills: Right to Left
+createPortfolioMarquee(".skills-grid","flow-left");
+
+// Design Toolkit: Left to Right
+createPortfolioMarquee(".tools-grid","flow-right");
+
+// Creative Interests: Left to Right
+createPortfolioMarquee(".interests-grid","flow-right");
+
 /* NEON TAP EFFECT */
 document.querySelectorAll(".shine-card").forEach(card => {
   card.addEventListener("click",function() {
     this.classList.remove("card-shine");
     void this.offsetWidth;
     this.classList.add("card-shine");
-    setTimeout(() => {
-      this.classList.remove("card-shine");
-    },900);
+    setTimeout(() => this.classList.remove("card-shine"),900);
   });
 });
+
 /* BACK TO TOP */
 window.addEventListener("scroll",() => {
   document.getElementById("backTop").classList.toggle(
     "visible",window.scrollY>400
   );
 });
+
 /* CURRENT YEAR */
 document.getElementById("year").textContent=new Date().getFullYear();
 </script>
