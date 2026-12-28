@@ -50,16 +50,9 @@
   --border:rgba(192,132,252,.24);
 }
 
-* {
-  margin:0;
-  padding:0;
-  box-sizing:border-box;
-}
+* {margin:0;padding:0;box-sizing:border-box;}
 
-html {
-  scroll-behavior:smooth;
-  overflow-x:clip;
-}
+html {scroll-behavior:smooth;overflow-x:clip;}
 
 body {
   width:100%;
@@ -142,24 +135,11 @@ header {
   gap:15px;
 }
 
-.logo {
-  font-size:22px;
-  font-weight:900;
-  color:var(--violet);
-}
+.logo {font-size:22px;font-weight:900;color:var(--violet);}
 
-.nav-links {
-  display:flex;
-  align-items:center;
-  gap:20px;
-}
+.nav-links {display:flex;align-items:center;gap:20px;}
 
-.nav-links a {
-  font-size:13px;
-  color:var(--muted);
-  transition:color .2s;
-}
-
+.nav-links a {font-size:13px;color:var(--muted);transition:color .2s;}
 .nav-links a:hover {color:var(--violet);}
 
 .menu-btn {
@@ -188,35 +168,13 @@ header {
   gap:50px;
 }
 
-.eyebrow {
-  color:var(--violet);
-  letter-spacing:4px;
-  font-size:12px;
-  margin-bottom:18px;
-}
+.eyebrow {color:var(--violet);letter-spacing:4px;font-size:12px;margin-bottom:18px;}
 
-.hero h1 {
-  font-size:clamp(38px,6vw,68px);
-  line-height:1.15;
-  margin-bottom:12px;
-}
+.hero h1 {font-size:clamp(38px,6vw,68px);line-height:1.15;margin-bottom:12px;}
+.hero h2 {font-size:25px;margin-bottom:18px;}
+.hero p {color:var(--muted);max-width:560px;margin-bottom:25px;}
 
-.hero h2 {
-  font-size:25px;
-  margin-bottom:18px;
-}
-
-.hero p {
-  color:var(--muted);
-  max-width:560px;
-  margin-bottom:25px;
-}
-
-.hero-buttons {
-  display:flex;
-  flex-wrap:wrap;
-  gap:12px;
-}
+.hero-buttons {display:flex;flex-wrap:wrap;gap:12px;}
 
 /* PROFILE */
 
@@ -233,10 +191,7 @@ header {
   transition:.3s;
 }
 
-.profile-frame:hover {
-  box-shadow:0 0 45px rgba(168,85,247,.65);
-  transform:scale(1.025);
-}
+.profile-frame:hover {box-shadow:0 0 45px rgba(168,85,247,.65);transform:scale(1.025);}
 
 .profile-photo {
   width:100%;
@@ -338,18 +293,11 @@ header {
   border-radius:20px;
 }
 
-.about-box p {
-  color:var(--muted);
-  margin-bottom:14px;
-}
+.about-box p {color:var(--muted);margin-bottom:14px;}
 
 /* CAREER */
 
-.timeline {
-  max-width:800px;
-  margin:auto;
-  position:relative;
-}
+.timeline {max-width:800px;margin:auto;position:relative;}
 
 .timeline::before {
   content:"";
@@ -361,10 +309,7 @@ header {
   background:linear-gradient(#a855f7,transparent);
 }
 
-.timeline-item {
-  position:relative;
-  padding:0 0 30px 45px;
-}
+.timeline-item {position:relative;padding:0 0 30px 45px;}
 
 .timeline-item::before {
   content:"";
@@ -392,20 +337,9 @@ header {
   mask-image:linear-gradient(to right,transparent,#000 8%,#000 92%,transparent);
 }
 
-.logo-track {
-  display:flex;
-  width:max-content;
-  align-items:center;
-  will-change:transform;
-}
+.logo-track {display:flex;width:max-content;align-items:center;will-change:transform;}
 
-.logo-group {
-  display:flex;
-  align-items:center;
-  flex:0 0 auto;
-  gap:48px;
-  padding-right:48px;
-}
+.logo-group {display:flex;align-items:center;flex:0 0 auto;gap:48px;padding-right:48px;}
 
 .logo-item {
   display:flex;
@@ -417,27 +351,24 @@ header {
   font-weight:600;
   letter-spacing:.2px;
   transition:transform .25s,color .25s;
-  background:transparent !important;
-  border:0 !important;
-  outline:0 !important;
-  box-shadow:none !important;
-  border-radius:0 !important;
-  padding:0 !important;
+  background:transparent!important;
+  border:0!important;
+  outline:0!important;
+  box-shadow:none!important;
+  border-radius:0!important;
+  padding:0!important;
 }
 
-.logo-item:hover {
-  transform:translateY(-4px);
-  color:#d8b4fe;
-}
+.logo-item:hover {transform:translateY(-4px);color:#d8b4fe;}
 
 .logo-item img {
   width:34px;
   height:34px;
   object-fit:contain;
   display:block;
-  background:transparent !important;
-  border:0 !important;
-  box-shadow:none !important;
+  background:transparent!important;
+  border:0!important;
+  box-shadow:none!important;
   filter:drop-shadow(0 0 7px rgba(168,85,247,.25));
 }
 
@@ -449,55 +380,24 @@ header {
   font-size:28px;
   color:#c084fc;
   font-weight:700;
-  background:transparent !important;
-  border:0 !important;
-  box-shadow:none !important;
+  background:transparent!important;
+  border:0!important;
+  box-shadow:none!important;
 }
 
 .logo-track.left {animation:flowLeft 34s linear infinite;}
 .logo-track.right {animation:flowRight 38s linear infinite;}
+.logo-marquee:hover .logo-track {animation-play-state:paused;}
 
-.logo-marquee:hover .logo-track {
-  animation-play-state:paused;
-}
-
-@keyframes flowLeft {
-  from {transform:translateX(0);}
-  to {transform:translateX(-50%);}
-}
-
-@keyframes flowRight {
-  from {transform:translateX(-50%);}
-  to {transform:translateX(0);}
-}
+@keyframes flowLeft {from {transform:translateX(0);}to {transform:translateX(-50%);}}
+@keyframes flowRight {from {transform:translateX(-50%);}to {transform:translateX(0);}}
 
 /* TECHNOLOGIES */
 
-.tech-stack-section {
-  width:100%;
-  padding:55px 0;
-  overflow:hidden;
-  position:relative;
-}
-
-.tech-stack-heading {
-  text-align:center;
-  margin-bottom:28px;
-}
-
-.tech-stack-heading h2 {
-  font-size:clamp(22px,4vw,32px);
-  font-weight:800;
-  letter-spacing:3px;
-  color:#fff;
-}
-
-.tech-stack-heading p {
-  color:#aaa;
-  font-size:13px;
-  letter-spacing:1px;
-  margin-top:8px;
-}
+.tech-stack-section {width:100%;padding:55px 0;overflow:hidden;position:relative;}
+.tech-stack-heading {text-align:center;margin-bottom:28px;}
+.tech-stack-heading h2 {font-size:clamp(22px,4vw,32px);font-weight:800;letter-spacing:3px;color:#fff;}
+.tech-stack-heading p {color:#aaa;font-size:13px;letter-spacing:1px;margin-top:8px;}
 
 .tech-marquee {
   width:100%;
@@ -507,52 +407,33 @@ header {
   mask-image:linear-gradient(to right,transparent,#000 10%,#000 90%,transparent);
 }
 
-.tech-marquee-track {
-  display:flex;
-  align-items:center;
-  width:max-content;
-  gap:35px;
-  animation:techFlow 32s linear infinite;
-}
-
-.tech-marquee:hover .tech-marquee-track {
-  animation-play-state:paused;
-}
+.tech-marquee-track {display:flex;align-items:center;width:max-content;gap:35px;animation:techFlow 32s linear infinite;}
+.tech-marquee:hover .tech-marquee-track {animation-play-state:paused;}
 
 .tech-card {
-  min-width:auto !important;
-  height:auto !important;
+  min-width:auto!important;
+  height:auto!important;
   display:flex;
   align-items:center;
   justify-content:center;
   gap:12px;
-  padding:10px 15px !important;
-  border:0 !important;
-  border-radius:0 !important;
-  background:transparent !important;
-  box-shadow:none !important;
-  outline:none !important;
+  padding:10px 15px!important;
+  border:0!important;
+  border-radius:0!important;
+  background:transparent!important;
+  box-shadow:none!important;
+  outline:none!important;
   color:#f5eaff;
   font-size:16px;
   font-weight:650;
   white-space:nowrap;
 }
 
-.tech-card img {
-  width:30px;
-  height:30px;
-  object-fit:contain;
-  background:transparent !important;
-  border:0 !important;
-  box-shadow:none !important;
-}
+.tech-card img {width:30px;height:30px;object-fit:contain;background:transparent!important;border:0!important;box-shadow:none!important;}
 
-@keyframes techFlow {
-  from {transform:translateX(0);}
-  to {transform:translateX(-50%);}
-}
+@keyframes techFlow {from {transform:translateX(0);}to {transform:translateX(-50%);}}
 
-/* EDUCATION - ARENA MULTIMEDIA */
+/* EDUCATION */
 
 .education-brand {
   display:flex;
@@ -563,9 +444,9 @@ header {
   width:100%;
   text-align:center;
   padding:10px 0 20px;
-  background:transparent !important;
-  border:0 !important;
-  box-shadow:none !important;
+  background:transparent!important;
+  border:0!important;
+  box-shadow:none!important;
   animation:arenaReveal 1.2s ease both;
 }
 
@@ -575,9 +456,9 @@ header {
   align-items:center;
   gap:12px;
   text-decoration:none;
-  background:transparent !important;
-  border:0 !important;
-  box-shadow:none !important;
+  background:transparent!important;
+  border:0!important;
+  box-shadow:none!important;
   animation:arenaFloat 4s ease-in-out infinite;
 }
 
@@ -586,52 +467,21 @@ header {
   width:min(320px,85vw);
   height:auto;
   object-fit:contain;
-  border:0 !important;
-  background:transparent !important;
-  box-shadow:none !important;
+  border:0!important;
+  background:transparent!important;
+  box-shadow:none!important;
   filter:drop-shadow(0 0 10px rgba(168,85,247,.15));
   transition:transform .4s ease,filter .4s ease;
 }
 
-.arena-link:hover img {
-  transform:scale(1.06);
-  filter:drop-shadow(0 0 18px rgba(192,132,252,.5));
-}
+.arena-link:hover img {transform:scale(1.06);filter:drop-shadow(0 0 18px rgba(192,132,252,.5));}
+.arena-visit {color:#c084fc;font-size:11px;letter-spacing:2px;opacity:.8;transition:.3s;}
+.arena-link:hover .arena-visit {opacity:1;letter-spacing:3px;}
+.education-brand h3 {color:#f5eaff;font-size:clamp(20px,3vw,26px);font-weight:800;letter-spacing:3px;}
+.education-brand p {color:var(--muted);font-size:13px;}
 
-.arena-visit {
-  color:#c084fc;
-  font-size:11px;
-  letter-spacing:2px;
-  opacity:.8;
-  transition:.3s;
-}
-
-.arena-link:hover .arena-visit {
-  opacity:1;
-  letter-spacing:3px;
-}
-
-.education-brand h3 {
-  color:#f5eaff;
-  font-size:clamp(20px,3vw,26px);
-  font-weight:800;
-  letter-spacing:3px;
-}
-
-.education-brand p {
-  color:var(--muted);
-  font-size:13px;
-}
-
-@keyframes arenaFloat {
-  0%,100% {transform:translateY(0);}
-  50% {transform:translateY(-9px);}
-}
-
-@keyframes arenaReveal {
-  from {opacity:0;transform:translateY(35px);}
-  to {opacity:1;transform:translateY(0);}
-}
+@keyframes arenaFloat {0%,100% {transform:translateY(0);}50% {transform:translateY(-9px);}}
+@keyframes arenaReveal {from {opacity:0;transform:translateY(35px);}to {opacity:1;transform:translateY(0);}}
 
 /* WORK */
 
@@ -648,6 +498,8 @@ header {
   color:#e9d5ff;
   font-size:25px;
 }
+
+/* PROJECT ACCESS MODAL */
 
 .modal {
   display:none;
@@ -685,6 +537,133 @@ header {
   border-radius:9px;
 }
 
+/* WHATSAPP ACCESS DENIED */
+
+.whatsapp-denied-overlay {
+  display:none;
+  position:fixed;
+  inset:0;
+  z-index:10000;
+  align-items:center;
+  justify-content:center;
+  padding:20px;
+  background:rgba(0,0,0,.91);
+  backdrop-filter:blur(12px);
+}
+
+.whatsapp-denied-overlay.show {
+  display:flex;
+  animation:waFade .35s ease both;
+}
+
+.whatsapp-denied-box {
+  position:relative;
+  width:min(410px,100%);
+  padding:42px 25px 32px;
+  text-align:center;
+  overflow:hidden;
+  background:linear-gradient(145deg,#140707,#090909);
+  border:1px solid #ff2525;
+  box-shadow:0 0 15px rgba(255,0,0,.4),
+             0 0 45px rgba(255,0,0,.18),
+             inset 0 0 25px rgba(255,0,0,.06);
+  animation:waPop .5s cubic-bezier(.2,.8,.2,1) both;
+}
+
+.whatsapp-denied-box::before {
+  content:"";
+  position:absolute;
+  top:0;
+  left:-100%;
+  width:100%;
+  height:2px;
+  background:linear-gradient(90deg,transparent,#ff3030,transparent);
+  animation:waScan 2s linear infinite;
+}
+
+.wa-lock {
+  font-size:54px;
+  margin-bottom:15px;
+  filter:drop-shadow(0 0 12px rgba(255,0,0,.65));
+  animation:waLockPulse 1.8s ease-in-out infinite;
+}
+
+.wa-denied-title {
+  color:#ff3030;
+  font-size:clamp(23px,6vw,30px);
+  font-weight:900;
+  letter-spacing:4px;
+  text-shadow:0 0 8px rgba(255,0,0,.7);
+  animation:waGlitch 2.5s infinite;
+}
+
+.wa-denied-subtitle {
+  color:#aaa;
+  font-size:11px;
+  letter-spacing:3px;
+  margin-top:10px;
+}
+
+.wa-denied-line {
+  width:65%;
+  height:2px;
+  margin:23px auto;
+  background:linear-gradient(90deg,transparent,#ff2525,transparent);
+  box-shadow:0 0 12px #ff2525;
+}
+
+.wa-denied-message {
+  color:#c7baba;
+  font-size:12px;
+  letter-spacing:1px;
+  margin-bottom:25px;
+}
+
+.wa-close {
+  display:inline-block;
+  min-width:130px;
+  padding:11px 25px;
+  color:white;
+  background:transparent;
+  border:1px solid #ff3030;
+  letter-spacing:3px;
+  font-size:12px;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.wa-close:hover {
+  background:#ff2525;
+  box-shadow:0 0 20px rgba(255,0,0,.5);
+}
+
+@keyframes waFade {
+  from {opacity:0;}
+  to {opacity:1;}
+}
+
+@keyframes waPop {
+  from {opacity:0;transform:scale(.75) translateY(25px);}
+  to {opacity:1;transform:scale(1) translateY(0);}
+}
+
+@keyframes waScan {
+  from {left:-100%;}
+  to {left:100%;}
+}
+
+@keyframes waLockPulse {
+  0%,100% {transform:scale(1);opacity:1;}
+  50% {transform:scale(1.09);opacity:.75;}
+}
+
+@keyframes waGlitch {
+  0%,90%,100% {transform:translateX(0);}
+  92% {transform:translateX(-2px);}
+  94% {transform:translateX(2px);}
+  96% {transform:translateX(-1px);}
+}
+
 /* CONTACT */
 
 .contact-grid {
@@ -709,48 +688,7 @@ header {
   font-size:22px;
 }
 
-.contact-card a {
-  color:#d8b4fe;
-  overflow-wrap:anywhere;
-}
-
-/* WHATSAPP FORM */
-
-.enquiry-form {
-  display:block;
-  max-width:480px;
-  margin:30px auto 0;
-  padding:25px;
-  border:1px solid var(--border);
-  border-radius:18px;
-  background:linear-gradient(145deg,#211332,#10091b);
-  box-shadow:0 0 22px rgba(168,85,247,.15);
-  position:relative;
-  overflow:hidden;
-}
-
-.enquiry-form h3 {font-size:24px;margin-bottom:8px;}
-
-.enquiry-form input {
-  width:100%;
-  padding:13px;
-  margin:9px 0 15px;
-  border:1px solid var(--border);
-  border-radius:9px;
-  background:#090512;
-  color:white;
-  font-size:15px;
-  outline:none;
-}
-
-.enquiry-form input:focus {
-  border-color:var(--violet);
-  box-shadow:0 0 12px rgba(168,85,247,.3);
-}
-
-.enquiry-form input::placeholder {color:#8f819f;}
-.enquiry-form label {color:#d8b4fe;font-size:13px;}
-.enquiry-form button {width:100%;margin-top:8px;}
+.contact-card a {color:#d8b4fe;overflow-wrap:anywhere;}
 
 /* SPARKLES */
 
@@ -771,7 +709,7 @@ header {
   100% {opacity:0;transform:translate(var(--x),var(--y)) scale(0);}
 }
 
-/* 3D PROFESSIONAL CHARACTER */
+/* 3D CHARACTER */
 
 #office3d-wrap {
   position:fixed;
@@ -784,11 +722,7 @@ header {
   filter:drop-shadow(0 0 18px rgba(168,85,247,.2));
 }
 
-#office3d {
-  width:100%;
-  height:100%;
-  display:block;
-}
+#office3d {width:100%;height:100%;display:block;}
 
 .character-caption {
   position:absolute;
@@ -847,32 +781,13 @@ footer {
 /* MOBILE */
 
 @media(max-width:800px) {
-  .hero-content {
-    grid-template-columns:1fr;
-    text-align:center;
-    gap:35px;
-  }
-
-  .profile-frame {
-    width:220px;
-    grid-row:1;
-  }
-
-  .hero p {
-    margin-left:auto;
-    margin-right:auto;
-  }
-
+  .hero-content {grid-template-columns:1fr;text-align:center;gap:35px;}
+  .profile-frame {width:220px;grid-row:1;}
+  .hero p {margin-left:auto;margin-right:auto;}
   .hero-buttons {justify-content:center;}
-
   .card-grid {grid-template-columns:repeat(2,minmax(0,1fr));}
-
   .menu-btn {display:block;}
-
-  .nav {
-    flex-wrap:wrap;
-    padding:12px 0;
-  }
+  .nav {flex-wrap:wrap;padding:12px 0;}
 
   .nav-links {
     display:none;
@@ -884,7 +799,6 @@ footer {
   }
 
   .nav-links.open {display:flex;}
-
   section {padding:60px 0;}
 
   #office3d-wrap {
@@ -900,24 +814,12 @@ footer {
 
 @media(max-width:600px) {
   .tech-stack-section {padding:35px 0;}
-
-  .tech-card {
-    font-size:13px;
-    gap:9px;
-    padding:8px 10px !important;
-  }
-
+  .tech-card {font-size:13px;gap:9px;padding:8px 10px!important;}
   .tech-card img {width:24px;height:24px;}
   .tech-marquee-track {gap:20px;}
-
   .logo-group {gap:28px;padding-right:28px;}
   .logo-item {font-size:14px;gap:9px;}
-
-  .logo-item img,.logo-symbol {
-    width:27px;
-    height:27px;
-    font-size:23px;
-  }
+  .logo-item img,.logo-symbol {width:27px;height:27px;font-size:23px;}
 }
 
 @media(max-width:430px) {
@@ -927,9 +829,9 @@ footer {
 
 @media(prefers-reduced-motion:reduce) {
   *,*::before,*::after {
-    animation:none !important;
-    transition:none !important;
-    scroll-behavior:auto !important;
+    animation:none!important;
+    transition:none!important;
+    scroll-behavior:auto!important;
   }
 }
 </style>
@@ -1095,7 +997,6 @@ footer {
 
     <div class="tech-marquee">
       <div class="tech-marquee-track">
-
         <div class="tech-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS">Tailwind CSS</div>
         <div class="tech-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5">HTML5</div>
         <div class="tech-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3">CSS3</div>
@@ -1113,7 +1014,6 @@ footer {
         <div class="tech-card" aria-hidden="true"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" alt="">Bootstrap</div>
         <div class="tech-card" aria-hidden="true"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="">GitHub</div>
         <div class="tech-card" aria-hidden="true"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="">Figma</div>
-
       </div>
     </div>
   </div>
@@ -1129,7 +1029,6 @@ footer {
 
   <div class="logo-marquee">
     <div class="logo-track right">
-
       <div class="logo-group">
         <div class="logo-item"><img src="https://cdn.simpleicons.org/adobephotoshop/31A8FF" alt="Photoshop">Photoshop</div>
         <div class="logo-item"><img src="https://cdn.simpleicons.org/adobeillustrator/FF9A00" alt="Illustrator">Illustrator</div>
@@ -1155,12 +1054,11 @@ footer {
         <div class="logo-item"><img src="https://cdn.simpleicons.org/coreldraw/00AEEF" alt="">CorelDRAW</div>
         <div class="logo-item"><img src="https://cdn.simpleicons.org/blender/EA7600" alt="">Blender</div>
       </div>
-
     </div>
   </div>
 </section>
 
-<!-- CREATIVE INTERESTS -->
+<!-- INTERESTS -->
 
 <section id="interests">
   <div class="container">
@@ -1170,7 +1068,6 @@ footer {
 
   <div class="logo-marquee">
     <div class="logo-track right">
-
       <div class="logo-group">
         <div class="logo-item"><span class="logo-symbol">✦</span>Creative Exploration</div>
         <div class="logo-item"><span class="logo-symbol">◈</span>Digital Experiences</div>
@@ -1188,7 +1085,6 @@ footer {
         <div class="logo-item"><span class="logo-symbol">▶</span>Motion & Animation</div>
         <div class="logo-item"><span class="logo-symbol">Aa</span>Typography</div>
       </div>
-
     </div>
   </div>
 </section>
@@ -1201,7 +1097,6 @@ footer {
     <p class="section-subtitle">Learning and Creative Foundation</p>
 
     <div class="education-brand">
-
       <a href="https://www.arena-multimedia.com/"
          target="_blank"
          rel="noopener noreferrer"
@@ -1213,12 +1108,10 @@ footer {
              loading="lazy">
 
         <span class="arena-visit">VISIT OFFICIAL WEBSITE ↗</span>
-
       </a>
 
       <h3>ARENA MULTIMEDIA</h3>
       <p>Creative Education & Multimedia</p>
-
     </div>
   </div>
 </section>
@@ -1256,7 +1149,7 @@ footer {
   </div>
 </section>
 
-<!-- ACCESS MODAL -->
+<!-- PROJECT ACCESS MODAL -->
 
 <div class="modal" id="accessModal" onclick="closeAccessOutside(event)">
   <div class="modal-content">
@@ -1267,6 +1160,40 @@ footer {
     <p>This is a visual access notice. It does not authenticate visitors or protect project files.</p>
     <br>
     <button class="btn" onclick="closeAccess()">UNDERSTOOD</button>
+  </div>
+</div>
+
+<!-- WHATSAPP ACCESS DENIED POPUP -->
+
+<div class="whatsapp-denied-overlay"
+     id="whatsappDenied"
+     onclick="closeWhatsAppDeniedOutside(event)"
+     role="dialog"
+     aria-modal="true"
+     aria-labelledby="waDeniedTitle">
+
+  <div class="whatsapp-denied-box">
+
+    <div class="wa-lock">🔒</div>
+
+    <h2 class="wa-denied-title" id="waDeniedTitle">
+      ACCESS DENIED
+    </h2>
+
+    <p class="wa-denied-subtitle">
+      UNAUTHORIZED ACCESS
+    </p>
+
+    <div class="wa-denied-line"></div>
+
+    <p class="wa-denied-message">
+      WHATSAPP ENQUIRY ACCESS IS RESTRICTED
+    </p>
+
+    <button class="wa-close" onclick="closeWhatsAppDenied()">
+      CLOSE
+    </button>
+
   </div>
 </div>
 
@@ -1288,8 +1215,12 @@ footer {
       <div class="glass-card contact-card shine-card">
         <div class="contact-icon">☏</div>
         <h3>WhatsApp Enquiry</h3>
-        <p style="color:var(--muted);margin:8px 0 15px;">Interested in working together?</p>
-        <button class="btn" onclick="showEnquiry()">SEND ENQUIRY</button>
+        <p style="color:var(--muted);margin:8px 0 15px;">
+          Interested in working together?
+        </p>
+        <button class="btn" onclick="showWhatsAppDenied()">
+          SEND ENQUIRY
+        </button>
       </div>
 
       <div class="glass-card contact-card shine-card">
@@ -1304,28 +1235,6 @@ footer {
         <a href="https://www.instagram.com/madrox_tejaa/" target="_blank" rel="noopener noreferrer">View Instagram Profile</a>
       </div>
 
-    </div>
-
-    <div class="enquiry-form" id="enquiryForm">
-      <h3 class="gradient-text">Work Enquiry</h3>
-
-      <p style="color:var(--muted);font-size:13px;margin-bottom:20px;">
-        Have a project or collaboration in mind? Fill in your details to contact me directly on WhatsApp.
-      </p>
-
-      <form onsubmit="sendEnquiry(event)">
-        <label for="visitorName">Your Name</label>
-        <input id="visitorName" type="text" placeholder="Enter your name" maxlength="80" autocomplete="name" required>
-
-        <label for="visitorPhone">Your Mobile Number</label>
-        <input id="visitorPhone" type="tel" placeholder="Enter your mobile number" maxlength="20" autocomplete="tel" pattern="[0-9+() -]{7,20}" required>
-
-        <button class="btn" type="submit">SEND ENQUIRY ON WHATSAPP</button>
-      </form>
-
-      <p style="color:var(--muted);font-size:12px;margin-top:14px;text-align:center;">
-        Your enquiry will open in WhatsApp for you to send.
-      </p>
     </div>
   </div>
 </section>
@@ -1376,7 +1285,7 @@ function closePhotoOutside(event) {
   if(event.target.id==="photoModal") closePhoto();
 }
 
-/* ACCESS MODAL */
+/* PROJECT ACCESS */
 
 function openAccess() {
   document.getElementById("accessModal").classList.add("show");
@@ -1392,43 +1301,35 @@ function closeAccessOutside(event) {
   if(event.target.id==="accessModal") closeAccess();
 }
 
+/* WHATSAPP ACCESS DENIED */
+
+function showWhatsAppDenied() {
+  const popup=document.getElementById("whatsappDenied");
+
+  popup.classList.add("show");
+  document.body.style.overflow="hidden";
+}
+
+function closeWhatsAppDenied() {
+  document.getElementById("whatsappDenied").classList.remove("show");
+  document.body.style.overflow="";
+}
+
+function closeWhatsAppDeniedOutside(event) {
+  if(event.target.id==="whatsappDenied") {
+    closeWhatsAppDenied();
+  }
+}
+
 /* ESCAPE KEY */
 
 document.addEventListener("keydown",event => {
   if(event.key==="Escape") {
     closeAccess();
     closePhoto();
+    closeWhatsAppDenied();
   }
 });
-
-/* WHATSAPP ENQUIRY */
-
-function showEnquiry() {
-  document.getElementById("enquiryForm").scrollIntoView({
-    behavior:"smooth",
-    block:"center"
-  });
-}
-
-function sendEnquiry(event) {
-  event.preventDefault();
-
-  const name=document.getElementById("visitorName").value.trim();
-  const phone=document.getElementById("visitorPhone").value.trim();
-
-  if(!name || !phone) return;
-
-  const message =
-    "Hi, I am interested in working with you.\n\n" +
-    "My Name: " + name + "\n" +
-    "My Contact Number: " + phone + "\n\n" +
-    "I would like to discuss a project or collaboration.";
-
-  const whatsappURL =
-    "https://wa.me/919502180670?text=" + encodeURIComponent(message);
-
-  window.open(whatsappURL,"_blank");
-}
 
 /* CLICK SPARKLES */
 
@@ -1534,13 +1435,11 @@ if(canvas && wrap) {
       new THREE.SphereGeometry(1,32,24),
       material
     );
-
     mesh.position.set(...pos);
     mesh.scale.set(...scale);
     mesh.castShadow=true;
     mesh.receiveShadow=true;
     parent.add(mesh);
-
     return mesh;
   }
 
@@ -1549,11 +1448,9 @@ if(canvas && wrap) {
       new THREE.CylinderGeometry(r1,r2,height,24),
       material
     );
-
     mesh.position.set(...pos);
     mesh.castShadow=true;
     parent.add(mesh);
-
     return mesh;
   }
 
@@ -1562,12 +1459,10 @@ if(canvas && wrap) {
       new THREE.BoxGeometry(...size),
       material
     );
-
     mesh.position.set(...pos);
     mesh.castShadow=true;
     mesh.receiveShadow=true;
     parent.add(mesh);
-
     return mesh;
   }
 
@@ -1590,17 +1485,11 @@ if(canvas && wrap) {
   sphere(head,skin,[0,0,0],[.39,.47,.34]);
   sphere(head,hair,[0,.25,-.035],[.4,.29,.35]);
 
-  /* FRONT HAIR */
-
   sphere(head,hair,[-.18,.29,.20],[.24,.14,.16]);
   sphere(head,hair,[.05,.36,.16],[.25,.12,.17]);
 
-  /* EARS */
-
   sphere(head,skin,[-.39,-.02,0],[.075,.12,.09]);
   sphere(head,skin,[.39,-.02,0],[.075,.12,.09]);
-
-  /* EYES */
 
   sphere(head,white,[-.14,.04,.302],[.075,.09,.035]);
   sphere(head,white,[.14,.04,.302],[.075,.09,.035]);
@@ -1608,18 +1497,13 @@ if(canvas && wrap) {
   sphere(head,dark,[-.13,.035,.333],[.032,.045,.018]);
   sphere(head,dark,[.15,.035,.333],[.032,.045,.018]);
 
-  /* SMILE */
-
   const smile=new THREE.Mesh(
     new THREE.TorusGeometry(.085,.012,8,24,Math.PI),
     dark
   );
-
   smile.position.set(0,-.14,.31);
   smile.rotation.z=Math.PI;
   head.add(smile);
-
-  /* SHIRT DETAILS */
 
   box(torso,shirtLight,[0,.22,.255],[.045,.42,.025]);
 
@@ -1670,31 +1554,19 @@ if(canvas && wrap) {
 
   box(laptop,dark,[0,0,0],[.85,.055,.52]);
 
-  const laptopScreen=box(
-    laptop,
-    screenMat,
-    [0,.30,-.23],
-    [.82,.57,.045]
-  );
-
+  const laptopScreen=box(laptop,screenMat,[0,.30,-.23],[.82,.57,.045]);
   laptopScreen.rotation.x=-.12;
 
   const screenGlow=new THREE.Mesh(
     new THREE.PlaneGeometry(.7,.44),
     new THREE.MeshBasicMaterial({color:0xc084fc})
   );
-
   screenGlow.position.set(0,.30,-.202);
   laptop.add(screenGlow);
 
   /* DESK */
 
-  box(
-    character,
-    mat(0x332347),
-    [0,.78,.45],
-    [1.55,.10,.72]
-  );
+  box(character,mat(0x332347),[0,.78,.45],[1.55,.10,.72]);
 
   /* FLOOR SHADOW */
 
@@ -1740,7 +1612,7 @@ if(canvas && wrap) {
   resize();
   window.addEventListener("resize",resize);
 
-  /* SECTION-BASED ANIMATION */
+  /* SECTION ANIMATION */
 
   let currentPose="home";
   let scrollProgress=0;
@@ -1789,9 +1661,6 @@ if(canvas && wrap) {
     requestAnimationFrame(animate);
 
     const t=reducedMotion ? 0 : clock.getElapsedTime();
-
-    /* SMOOTH PROFESSIONAL MOTION FLOW */
-
     const flow=Math.sin(scrollProgress*Math.PI*2);
 
     character.position.y=Math.sin(t*1.7)*.045;
