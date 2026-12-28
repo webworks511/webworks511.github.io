@@ -299,7 +299,7 @@ header {
   cursor:pointer;
 }
 
-/* GENERAL CONTENT CARDS */
+/* CONTENT CARDS */
 
 .card-grid {
   display:grid;
@@ -381,7 +381,7 @@ header {
 .year {color:var(--violet);font-size:13px;}
 .timeline-item h3 {color:#e9d5ff;}
 
-/* ALL LOGO MARQUEES */
+/* LOGO MARQUEES */
 
 .logo-marquee {
   width:100%;
@@ -471,7 +471,7 @@ header {
   to {transform:translateX(0);}
 }
 
-/* TECHNOLOGIES - NO BOXES */
+/* TECHNOLOGIES */
 
 .tech-stack-section {
   width:100%;
@@ -552,7 +552,7 @@ header {
   to {transform:translateX(-50%);}
 }
 
-/* EDUCATION - LOGO ONLY, NO BOX */
+/* EDUCATION - ARENA MULTIMEDIA */
 
 .education-brand {
   display:flex;
@@ -566,17 +566,49 @@ header {
   background:transparent !important;
   border:0 !important;
   box-shadow:none !important;
+  animation:arenaReveal 1.2s ease both;
 }
 
-.education-brand img {
+.arena-link {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:12px;
+  text-decoration:none;
+  background:transparent !important;
+  border:0 !important;
+  box-shadow:none !important;
+  animation:arenaFloat 4s ease-in-out infinite;
+}
+
+.arena-link img {
   display:block;
   width:min(320px,85vw);
   height:auto;
   object-fit:contain;
-  border:0;
-  background:transparent;
-  box-shadow:none;
+  border:0 !important;
+  background:transparent !important;
+  box-shadow:none !important;
   filter:drop-shadow(0 0 10px rgba(168,85,247,.15));
+  transition:transform .4s ease,filter .4s ease;
+}
+
+.arena-link:hover img {
+  transform:scale(1.06);
+  filter:drop-shadow(0 0 18px rgba(192,132,252,.5));
+}
+
+.arena-visit {
+  color:#c084fc;
+  font-size:11px;
+  letter-spacing:2px;
+  opacity:.8;
+  transition:.3s;
+}
+
+.arena-link:hover .arena-visit {
+  opacity:1;
+  letter-spacing:3px;
 }
 
 .education-brand h3 {
@@ -584,6 +616,21 @@ header {
   font-size:clamp(20px,3vw,26px);
   font-weight:800;
   letter-spacing:3px;
+}
+
+.education-brand p {
+  color:var(--muted);
+  font-size:13px;
+}
+
+@keyframes arenaFloat {
+  0%,100% {transform:translateY(0);}
+  50% {transform:translateY(-9px);}
+}
+
+@keyframes arenaReveal {
+  from {opacity:0;transform:translateY(35px);}
+  to {opacity:1;transform:translateY(0);}
 }
 
 /* WORK */
@@ -724,7 +771,7 @@ header {
   100% {opacity:0;transform:translate(var(--x),var(--y)) scale(0);}
 }
 
-/* 3D OFFICE CHARACTER */
+/* 3D PROFESSIONAL CHARACTER */
 
 #office3d-wrap {
   position:fixed;
@@ -1154,10 +1201,24 @@ footer {
     <p class="section-subtitle">Learning and Creative Foundation</p>
 
     <div class="education-brand">
-      <img src="arena-multimedia-logo.png"
-           alt="Original Arena Multimedia Logo"
-           loading="lazy">
+
+      <a href="https://www.arena-multimedia.com/"
+         target="_blank"
+         rel="noopener noreferrer"
+         class="arena-link"
+         aria-label="Visit official Arena Animation website">
+
+        <img src="arena-multimedia-logo.PNG"
+             alt="Original Arena Multimedia Logo"
+             loading="lazy">
+
+        <span class="arena-visit">VISIT OFFICIAL WEBSITE ↗</span>
+
+      </a>
+
       <h3>ARENA MULTIMEDIA</h3>
+      <p>Creative Education & Multimedia</p>
+
     </div>
   </div>
 </section>
@@ -1271,7 +1332,7 @@ footer {
 
 </main>
 
-<!-- 3D OFFICE CHARACTER -->
+<!-- 3D PROFESSIONAL CHARACTER -->
 
 <div id="office3d-wrap" aria-label="Animated 3D office designer character">
   <canvas id="office3d"></canvas>
@@ -1729,8 +1790,15 @@ if(canvas && wrap) {
 
     const t=reducedMotion ? 0 : clock.getElapsedTime();
 
+    /* SMOOTH PROFESSIONAL MOTION FLOW */
+
+    const flow=Math.sin(scrollProgress*Math.PI*2);
+
     character.position.y=Math.sin(t*1.7)*.045;
-    character.rotation.y=Math.sin(t*.55)*.08;
+    character.position.x=flow*.18;
+    character.rotation.y=Math.sin(t*.55)*.08+flow*.06;
+    character.rotation.z=Math.sin(t*.8)*.025;
+
     ring.rotation.z=t*.16;
 
     leftArm.pivot.rotation.z=-.08;
@@ -1788,6 +1856,7 @@ if(canvas && wrap) {
     }
 
     const walking=Math.min(Math.abs(scrollProgress)*.3,.12);
+
     leftLeg.rotation.x=Math.sin(t*2)*walking;
     rightLeg.rotation.x=-Math.sin(t*2)*walking;
 
